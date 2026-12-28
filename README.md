@@ -4,18 +4,22 @@ Open dataset & agent skill for [homeespressoplan.com](https://homeespressoplan.c
 
 ## Contents
 
-- `SKILL.md` — agent skill (mirrored from https://homeespressoplan.com/SKILL.md)
+- `SKILL.md` — agent skill, mirrored from https://homeespressoplan.com/SKILL.md
+- `data/devices.json` — snapshot of `GET /api/v1/devices`
+- `data/cases.json` — snapshot of `GET /api/v1/cases`
 - `data/manifest.json` — dataset manifest with live API endpoints
+- `scripts/update.py` — refresh the snapshots from the live API (run weekly by GitHub Actions)
 
 ## Dataset (live API, free, no key)
 
-- Machines (12): https://homeespressoplan.com/api/v1/machines
-- Grinders (12): https://homeespressoplan.com/api/v1/grinders
-- Diagnosed cases (8): https://homeespressoplan.com/api/v1/cases
-- Payback calculator: https://homeespressoplan.com/api/v1/calc?drinks_per_day=2&cafe_price_usd=5&setup_cost_usd=900
-- OpenAPI: https://homeespressoplan.com/api/v1/openapi.json
+- Devices: https://homeespressoplan.com/api/v1/devices
+- Worked cases: https://homeespressoplan.com/api/v1/cases
+- Budget calculator: https://homeespressoplan.com/api/v1/calc?budget_usd=900&drinks_per_day=2
+- API index: https://homeespressoplan.com/api/v1
 - MCP: POST https://homeespressoplan.com/api/mcp
+
+Prices are dated snapshots, not live quotes; cite each record's `source_date`.
 
 ## License
 
-CC BY 4.0. Cite Home Espresso Plan (homeespressoplan.com).
+CC BY 4.0. Cite HomeEspressoPlan (homeespressoplan.com).
