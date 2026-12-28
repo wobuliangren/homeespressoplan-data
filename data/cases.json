@@ -44,13 +44,13 @@
       "conditions": {
         "cabinet_height_in": 13,
         "planning_heights_in": {
-          "breville-bambino": 12.2,
+          "breville-bambino": 13.5,
           "breville-bambino-plus": 14.3,
           "gaggia-classic-pro-e24": 15.5
         }
       },
       "result": {
-        "breville-bambino": "fits (planning height 12.2 in)",
+        "breville-bambino": "not a verified fit (conservative planning height 13.5 in; published heights conflict 12.0-13.5 in)",
         "breville-bambino-plus": "does not fit (planning height 14.3 in)",
         "gaggia-classic-pro-e24": "does not fit (planning height 15.5 in)"
       },
@@ -61,7 +61,7 @@
   ],
   "site": "HomeEspressoPlan",
   "url": "https://homeespressoplan.com/",
-  "licence": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
+  "license": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
   "api_version": "1.1.0",
   "formula_version": "1.0.0",
   "data_updated": "2026-12-24",

@@ -17,7 +17,7 @@
           "d": 13.7,
           "h": 12
         },
-        "clearance_notes": "Retailer-measured footprint 6.3 x 13.7 x 12 in; Breville's own listing gives 11.9 x 6.1 x 13.5 in with unclear axis order, so plan against the larger depth/height and measure your cabinet run. Rear tank lifts up and out, so it needs headroom or a pull-forward.",
+        "clearance_notes": "Published heights conflict: retailer measurements near 12.0-12.2 in vs Breville listing 11.9 x 6.1 x 13.5 in with unclear axis order. Planning height is the conservative 13.5 in until the exact US SKU is measured, so a 13-inch cabinet is NOT a verified fit. Rear tank lifts up and out, needing headroom or pull-forward.",
         "heating": "ThermoJet (single path, sequential brew/steam), PID, ready in about 3 seconds per Breville",
         "portafilter_mm": 54,
         "tank_access": "Rear removable tank, 47 fl oz (1.4 L), lifts up and out",
@@ -44,17 +44,17 @@
           },
           {
             "source_type": "manufacturer",
-            "label": "Breville listing 11.9 x 6.1 x 13.5 in, axis order unclear — not used as height",
+            "label": "Breville listing 11.9 x 6.1 x 13.5 in, axis order unclear - 13.5 used as conservative planning height",
             "w": null,
             "d": null,
             "h": null,
-            "date_checked": "2026-12-24"
+            "date_checked": "2026-12-28"
           }
         ],
         "planning_dimensions_in": {
           "w": 6.3,
           "d": 13.7,
-          "h": 12.2
+          "h": 13.5
         },
         "dimension_conflict": true,
         "tank_removal": {
@@ -651,11 +651,11 @@
         "dimension_records": [
           {
             "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
+            "label": "Whole Latte Love listing 5.9 x 13 x 12 in, agreeing with De'Longhi 149 x 330 x 305 mm technical data",
             "w": 5.9,
             "d": 13,
             "h": 12,
-            "date_checked": "2026-12-24"
+            "date_checked": "2026-12-28"
           }
         ],
         "planning_dimensions_in": {
@@ -672,12 +672,12 @@
       },
       "price": {
         "amount_usd": 299.95,
-        "merchant": "Whole Latte Love (via Samba Coffee price check)",
+        "merchant": "Whole Latte Love (US retailer, direct listing)",
         "config": "EC885M",
         "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "http://samba.coffee/espresso-machines/delonghi-dedica-arte?from=%2Fespresso-machines%3Fbrand%3DNinja%23catalog"
+        "source_date": "2026-12-28",
+        "reviewed_date": "2026-12-28",
+        "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine"
       },
       "compatibility": [
         {
@@ -716,9 +716,9 @@
       ],
       "sources": [
         {
-          "label": "Dedica Arte specs and US price check",
-          "url": "http://samba.coffee/espresso-machines/delonghi-dedica-arte?from=%2Fespresso-machines%3Fbrand%3DNinja%23catalog",
-          "date_checked": "2026-12-24",
+          "label": "Whole Latte Love Dedica Arte EC885M listing - price, dimensions, tank",
+          "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine",
+          "date_checked": "2026-12-28",
           "fields": [
             "dimensions_in",
             "heating",
@@ -728,7 +728,7 @@
           ]
         },
         {
-          "label": "Dedica review summarising De'Longhi specification sheet",
+          "label": "Dedica review summarizing De'Longhi specification sheet",
           "url": "https://bestelectricproducts.com/espresso-machines/delonghi-dedica-arte",
           "date_checked": "2026-12-24",
           "fields": [
@@ -1672,7 +1672,7 @@
   ],
   "site": "HomeEspressoPlan",
   "url": "https://homeespressoplan.com/",
-  "licence": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
+  "license": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
   "api_version": "1.1.0",
   "formula_version": "1.0.0",
   "data_updated": "2026-12-24",
