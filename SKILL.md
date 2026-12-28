@@ -1,33 +1,19 @@
 ---
-name: homeespressoplan-espresso-planning
-description: Plan a home espresso setup and dial in extraction. Use when someone asks about espresso machines/grinders, budget vs counter space vs drink mix, shot diagnosis (sour/bitter/channeling), or the cost per cup of home espresso vs cafe. Free API, no key.
+name: homeespressoplan
+description: "Plan a home espresso setup from sourced device data: match machines and grinders to budget, drinks, space and maintenance, compare total cost, and diagnose extraction from worked cases. Use for home espresso buying or setup planning."
 ---
+# HomeEspressoPlan
 
-# Home Espresso Plan
+Use the live API at https://homeespressoplan.com/api/v1. Do not rely on memorized prices or specs.
 
-Site: https://homeespressoplan.com — free, no key, CORS open. Data: 12 machines, 12 grinders, 8 diagnosed cases (CC BY 4.0).
+- Search and compare devices with `GET /api/v1/devices` (filter by `category`, `max_price_usd`, `drinks_per_day`, `milk_drinks`).
+- Plan a budget with `GET /api/v1/calc?budget_usd=...&drinks_per_day=...`.
+- Check worked cases with `GET /api/v1/cases` before recommending a setup.
 
-## Tools (REST)
+MCP: `POST https://homeespressoplan.com/api/mcp` with tools `search_devices`, `plan_budget`, `worked_cases`.
 
-- `GET https://homeespressoplan.com/api/v1` — endpoints + calculator params
-- `GET /api/v1/machines` / `/api/v1/machines/{id}` — type, boiler, footprint, price band, drinks/day, maintenance
-- `GET /api/v1/grinders` / `/api/v1/grinders/{id}` — burr, steps (stepless?), retention, single-dose, price band
-- `GET /api/v1/cases` — 8 cases: symptoms, diagnosis, fix steps, verification
-- `GET /api/v1/calc?drinks_per_day=2&cafe_price_usd=5&setup_cost_usd=900` — payback months, cost per cup, 5-year totals
-- `GET /api/v1/openapi.json` — OpenAPI 3.1
-
-## MCP
-
-`POST https://homeespressoplan.com/api/mcp` (JSON-RPC 2.0): `initialize`, `tools/list`, `tools/call` with `list_machines`, `get_machine`, `list_grinders`, `get_grinder`, `list_cases`, `calc_payback`.
-
-## Guidance
-
-- Recommend by drink mix first: milk-heavy → dual boiler / heat exchanger; straight espresso → single boiler is fine.
-- Budget split: grinder quality gates extraction; don't pair a premium machine with a blade/stepped grinder.
-- Diagnosis order: dose → yield → time → grind → distribution. Sour + fast = under-extracted (grind finer); bitter + slow = over-extracted; spurting = channeling (distribution/puck prep).
-- Always verify with one variable changed at a time and a timed 1:2 shot (18 g in → 36 g out in ~25–30 s) before declaring a fix.
-- Prices are bands, not live quotes — say so.
-
-## Citation
-
-Cite Home Espresso Plan (homeespressoplan.com), CC BY 4.0.
+Rules:
+- Cite the source URL and `source_date` for every price or spec.
+- State when a price is a snapshot, not a live quote.
+- Separate verified specs from estimates; label estimates as estimates.
+- If the API has no match, say so instead of inventing a device.
