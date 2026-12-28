@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "id": "first-setup-800",
+      "title": "First setup on an $800 budget",
+      "conditions": {
+        "budget_usd": 800,
+        "machine": "Breville Bambino (BES450)",
+        "machine_price_usd": 299.95,
+        "grinder_price_usd": 199.95
+      },
+      "result": {
+        "setup_total_usd": 499.9,
+        "reserve_usd": 300.1
+      },
+      "note": "Machine price is a dated third-party listing; reserve covers accessories, beans and price movement. Tax/shipping excluded.",
+      "url": "https://homeespressoplan.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "upgrade-keep-machine-800",
+      "title": "Own a Bambino, $800 upgrade budget",
+      "conditions": {
+        "budget_usd": 800,
+        "owned_machine": true,
+        "owned_machine_model": "Breville Bambino (BES450)",
+        "machine_price_usd": 0,
+        "grinder_price_usd": 199.95,
+        "accessories_usd": 0,
+        "problem": "grind consistency"
+      },
+      "result": {
+        "recommendation": "Keep your machine; upgrade the grinder first",
+        "spend_usd": 199.95,
+        "reserve_usd": 600.05
+      },
+      "note": "Do not rebuy the machine; the grinder is the limiter.",
+      "url": "https://homeespressoplan.com/planner",
+      "source_date": "2026-12-24"
+    },
+    {
+      "id": "cabinet-13in",
+      "title": "13-inch cabinet clearance",
+      "conditions": {
+        "cabinet_height_in": 13,
+        "planning_heights_in": {
+          "breville-bambino": 12.2,
+          "breville-bambino-plus": 14.3,
+          "gaggia-classic-pro-e24": 15.5
+        }
+      },
+      "result": {
+        "breville-bambino": "fits (planning height 12.2 in)",
+        "breville-bambino-plus": "does not fit (planning height 14.3 in)",
+        "gaggia-classic-pro-e24": "does not fit (planning height 15.5 in)"
+      },
+      "note": "Planning dimensions are conservative (largest across sources); tank removal needs extra headroom.",
+      "url": "https://homeespressoplan.com/",
+      "source_date": "2026-12-24"
+    }
+  ],
+  "site": "HomeEspressoPlan",
+  "url": "https://homeespressoplan.com/",
+  "licence": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
+  "api_version": "1.1.0",
+  "formula_version": "1.0.0",
+  "data_updated": "2026-12-24",
+  "prices": "Dated reference prices from named sources, not live retailer prices; check the retailer before buying."
+}
