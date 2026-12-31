@@ -1,17 +1,25 @@
 {
-  "name": "homeespressoplan-data",
-  "site": "https://homeespressoplan.com",
-  "skill": "https://homeespressoplan.com/SKILL.md",
-  "license": "CC BY 4.0",
-  "files": {
-    "devices": "data/devices.json",
-    "cases": "data/cases.json"
-  },
-  "endpoints": {
-    "index": "https://homeespressoplan.com/api/v1",
-    "devices": "https://homeespressoplan.com/api/v1/devices",
-    "cases": "https://homeespressoplan.com/api/v1/cases",
-    "calc": "https://homeespressoplan.com/api/v1/calc",
-    "mcp": "https://homeespressoplan.com/api/mcp"
-  }
+ "title": "HomeEspressoPlan equipment, worked-cases and guides dataset",
+ "description": "home espresso setup planning: equipment dimensions, cabinet fit, 54mm/58mm compatibility, budget allocation worked cases and published guides",
+ "keywords": [
+  "espresso",
+  "coffee equipment",
+  "cabinet clearance",
+  "budget planning"
+ ],
+ "license": "CC-BY-4.0",
+ "version": "2026-12-31",
+ "data_updated": "2026-12-24",
+ "records": {
+  "devices": 16,
+  "cases": 3,
+  "pages": 24,
+  "total": 43
+ },
+ "official_url": "https://homeespressoplan.com/",
+ "api_url": "https://homeespressoplan.com/api/v1",
+ "mcp_url": "https://homeespressoplan.com/api/mcp",
+ "calculator_tool": "plan_budget",
+ "sha256": "2d24e9ac6838cbc6707ab27658bee3863db4c8295266012598c4279fa7825612",
+ "packaged": "2026-12-31"
 }

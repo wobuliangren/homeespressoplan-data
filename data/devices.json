@@ -1,1680 +1,1676 @@
 {
-  "devices": [
-    {
-      "id": "breville-bambino",
-      "brand": "Breville",
-      "model": "the Bambino (BES450)",
-      "category": "machine",
-      "us_sku_or_variant": "BES450BSS1BUS1 (brushed stainless)",
-      "status": "current US model",
-      "aliases": [
-        "Bambino",
-        "BES450"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 6.3,
-          "d": 13.7,
-          "h": 12
-        },
-        "clearance_notes": "Published heights conflict: retailer measurements near 12.0-12.2 in vs Breville listing 11.9 x 6.1 x 13.5 in with unclear axis order. Planning height is the conservative 13.5 in until the exact US SKU is measured, so a 13-inch cabinet is NOT a verified fit. Rear tank lifts up and out, needing headroom or pull-forward.",
-        "heating": "ThermoJet (single path, sequential brew/steam), PID, ready in about 3 seconds per Breville",
-        "portafilter_mm": 54,
-        "tank_access": "Rear removable tank, 47 fl oz (1.4 L), lifts up and out",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual steam wand",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Retailer-measured footprint cited in device record",
-            "w": 6.3,
-            "d": 13.7,
-            "h": 12,
-            "date_checked": "2026-12-24"
-          },
-          {
-            "source_type": "third-party",
-            "label": "Earlier fit-checker record (provisional, pending official-manual verification)",
-            "w": null,
-            "d": 12.7,
-            "h": 12.2,
-            "date_checked": "2026-12-24"
-          },
-          {
-            "source_type": "manufacturer",
-            "label": "Breville listing 11.9 x 6.1 x 13.5 in, axis order unclear - 13.5 used as conservative planning height",
-            "w": null,
-            "d": null,
-            "h": null,
-            "date_checked": "2026-12-28"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 6.3,
-          "d": 13.7,
-          "h": 13.5
-        },
-        "dimension_conflict": true,
-        "tank_removal": {
-          "direction": "rear/top",
-          "evidence_level": "third-party",
-          "note": "Rear tank lifts up and out; needs headroom or pull-forward."
-        }
-      },
-      "price": {
-        "amount_usd": 299.95,
-        "merchant": "Breville US list price (via third-party summary — not read directly from Breville)",
-        "config": "BES450 brushed stainless",
-        "promo": false,
-        "source_date": "2026-12-01",
-        "reviewed_date": "2026-12-24",
-        "url": "https://express-coffee.com/gear/bambino-bes450/"
-      },
-      "compatibility": [
-        {
-          "relation": "Verified item only: Breville 54mm single/dual-wall baskets — Breville US basket page (SP0001518) lists BES450 under Works With. Other 54mm accessories are not verified item by item; 58mm tools do not transfer",
-          "evidence_level": "official",
-          "source": "Breville US 54mm basket product page lists BES450 under Works With"
-        },
-        {
-          "relation": "Simultaneous brew + steam is not available; milk is steamed after the shot",
-          "evidence_level": "official",
-          "source": "Breville ThermoJet single-path design as described on the BES450 page"
-        }
-      ],
-      "fit": {
-        "who_for": "Existing owners who want fast heat-up and manual milk in a narrow body, and anyone keeping a Bambino while upgrading the grinder first.",
-        "who_not": "Do not buy it to end a back-to-back milk-drink queue, or if you want 58mm accessories to carry to your next machine.",
-        "limits": [
-          "Sequential steam: brew, then steam",
-          "54mm accessory ecosystem, not 58mm",
-          "No built-in grinder; budget for one separately"
-        ],
-        "solves": [
-          "Slow warm-up",
-          "Tight counter width",
-          "Manual milk control at a low machine price"
-        ]
-      },
-      "alternatives": [
-        "breville-bambino-plus",
-        "delonghi-dedica-arte"
-      ],
-      "related_articles": [
-        "/bambino-800",
-        "/bambino-upgrade-path",
-        "/counter-clearance"
-      ],
-      "sources": [
-        {
-          "label": "Breville US Bambino specifications via Express Coffee summary of Breville US specs",
-          "url": "https://express-coffee.com/gear/bambino-bes450/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "portafilter_mm",
-            "price",
-            "dimensions conflict note"
-          ]
-        },
-        {
-          "label": "Compact-machine comparison citing Breville dimensions and rear tank",
-          "url": "https://caffro.com/best-compact-espresso-machine/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "tank_access",
-            "dimensions_in"
-          ]
-        },
-        {
-          "label": "Breville US 54mm basket compatibility list",
-          "url": "https://www.breville.com/en-us/product/sp0001518",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
+ "devices": [
+  {
+   "id": "breville-bambino",
+   "brand": "Breville",
+   "model": "the Bambino (BES450)",
+   "category": "machine",
+   "us_sku_or_variant": "BES450BSS1BUS1 (brushed stainless)",
+   "status": "current US model",
+   "aliases": [
+    "Bambino",
+    "BES450"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 6.3,
+     "d": 13.7,
+     "h": 12.0
     },
-    {
-      "id": "breville-bambino-plus",
-      "brand": "Breville",
-      "model": "the Bambino Plus (BES500)",
-      "category": "machine",
-      "us_sku_or_variant": "BES500 (brushed stainless)",
-      "status": "current US model",
-      "aliases": [
-        "Bambino Plus",
-        "BES500"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 7.4,
-          "d": 11.9,
-          "h": 14.3
-        },
-        "clearance_notes": "Breville lists 11.9 x 7.4 x 14.3 in; third-party measurements put height near 12 in, so plan against the taller listed figure until you can measure the exact SKU. Tank removal direction not verified from an official source.",
-        "heating": "ThermoJet (single path, sequential brew/steam), PID, ready in about 3 seconds per Breville",
-        "portafilter_mm": 54,
-        "tank_access": "Removable tank, 64 fl oz (1.9 L); removal direction not verified",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Automatic hands-free texturing (3 temperatures x 3 foam levels) with manual override; supplied jug required for auto mode",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "manufacturer",
-            "label": "Breville listed 11.9 x 7.4 x 14.3 in (D x W x H as recorded)",
-            "w": 7.4,
-            "d": 11.9,
-            "h": 14.3,
-            "date_checked": "2026-12-24"
-          },
-          {
-            "source_type": "third-party",
-            "label": "Earlier fit-checker / third-party measurement near 12.2 in high, 12.7 in deep (provisional)",
-            "w": null,
-            "d": 12.7,
-            "h": 12.2,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 7.4,
-          "d": 12.7,
-          "h": 14.3
-        },
-        "dimension_conflict": true,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "Tank removal direction not verified from an official source; refill and daily operation cannot be confirmed from our records."
-        }
-      },
-      "price": {
-        "amount_usd": 499.95,
-        "merchant": "Seattle Coffee Gear (list price; promotions may differ)",
-        "config": "BES500 brushed stainless",
-        "promo": false,
-        "source_date": null,
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
-        "source_date_note": "Source price date unknown — the retailer listing does not publish one; last reviewed 2026-12-24"
-      },
-      "compatibility": [
-        {
-          "relation": "Verified item only: Breville 54mm single/dual-wall baskets — Breville US basket page (SP0001518) lists BES500 under Works With. Other 54mm accessories are not verified item by item; 58mm tools do not transfer",
-          "evidence_level": "official",
-          "source": "Breville US 54mm basket page lists BES500"
-        },
-        {
-          "relation": "Automatic milk is not simultaneous brew + steam",
-          "evidence_level": "official",
-          "source": "Breville BES500 automatic texturing description; single ThermoJet path"
-        }
-      ],
-      "fit": {
-        "who_for": "Milk-drink households who want hands-free texturing without learning manual steaming, in a compact body.",
-        "who_not": "Do not buy it expecting to brew and steam at the same time, or as a step toward 58mm accessories.",
-        "limits": [
-          "Sequential steam despite automatic milk",
-          "Auto mode needs the supplied jug on the sensor",
-          "54mm ecosystem; no built-in grinder"
-        ],
-        "solves": [
-          "Manual steaming skill barrier",
-          "Inconsistent milk temperature",
-          "Fast weekday milk drinks"
-        ]
-      },
-      "alternatives": [
-        "breville-bambino",
-        "breville-barista-pro"
-      ],
-      "related_articles": [
-        "/bambino-800",
-        "/simultaneous-brew-steam",
-        "/bambino-upgrade-path"
-      ],
-      "sources": [
-        {
-          "label": "Bambino vs Bambino Plus from Breville US pages/manuals",
-          "url": "https://espressoexplained.com/breville-bambino-vs-bambino-plus/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "portafilter_mm",
-            "tank size",
-            "dimensions_in"
-          ]
-        },
-        {
-          "label": "Seattle Coffee Gear Bambino Plus listing (reference price)",
-          "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "price"
-          ]
-        },
-        {
-          "label": "Breville US 54mm basket compatibility list",
-          "url": "https://www.breville.com/en-us/product/sp0001518",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
+    "clearance_notes": "Published heights conflict: retailer measurements near 12.0-12.2 in vs Breville listing 11.9 x 6.1 x 13.5 in with unclear axis order. Planning height is the conservative 13.5 in until the exact US SKU is measured, so a 13-inch cabinet is NOT a verified fit. Rear tank lifts up and out, needing headroom or pull-forward.",
+    "heating": "ThermoJet (single path, sequential brew/steam), PID, ready in about 3 seconds per Breville",
+    "portafilter_mm": 54,
+    "tank_access": "Rear removable tank, 47 fl oz (1.4 L), lifts up and out",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual steam wand",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Retailer-measured footprint cited in device record",
+      "w": 6.3,
+      "d": 13.7,
+      "h": 12.0,
+      "date_checked": "2026-12-24"
+     },
+     {
+      "source_type": "third-party",
+      "label": "Earlier fit-checker record (provisional, pending official-manual verification)",
+      "w": null,
+      "d": 12.7,
+      "h": 12.2,
+      "date_checked": "2026-12-24"
+     },
+     {
+      "source_type": "manufacturer",
+      "label": "Breville listing 11.9 x 6.1 x 13.5 in, axis order unclear - 13.5 used as conservative planning height",
+      "w": null,
+      "d": null,
+      "h": null,
+      "date_checked": "2026-12-28"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 6.3,
+     "d": 13.7,
+     "h": 13.5
     },
-    {
-      "id": "gaggia-classic-pro-e24",
-      "brand": "Gaggia",
-      "model": "Classic Pro E24",
-      "category": "machine",
-      "us_sku_or_variant": "Stainless Steel / No Accents (Whole Latte Love SKU 67268)",
-      "status": "current US model",
-      "aliases": [
-        "Gaggia Classic Pro",
-        "Classic E24",
-        "GCP E24"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 8,
-          "d": 9.5,
-          "h": 14.2
-        },
-        "clearance_notes": "Retailer depth of 9.5 in is body depth; allow extra for the portafilter handle and drip-tray pull. Tank access direction not verified from an official source. Planning height 15.5 in is a historical provisional value from an earlier in-house record, not independent third-party evidence; official-manual verification pending.",
-        "heating": "Single brass boiler (dual-use: brew or steam, sequential)",
-        "portafilter_mm": 58,
-        "tank_access": "72 fl oz reservoir; removal direction not verified",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual professional steam wand",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Whole Latte Love listing dimensions",
-            "w": 8,
-            "d": 9.5,
-            "h": 14.2,
-            "date_checked": "2026-12-24"
-          },
-          {
-            "source_type": "historical-provisional",
-            "label": "Historical provisional value 15.5 in high from an earlier in-house fit-checker record — NOT independent third-party evidence; pending official-manual verification",
-            "w": null,
-            "d": 9.5,
-            "h": 15.5,
-            "date_checked": "2026-12-24",
-            "evidence_note": "No independently checkable original source on file; conservative planning assumption only until the official manual is verified."
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 8,
-          "d": 9.5,
-          "h": 15.5
-        },
-        "dimension_conflict": true,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "Tank access direction not verified from an official source; refill and daily operation cannot be confirmed from our records."
-        }
-      },
-      "price": {
-        "amount_usd": 499,
-        "merchant": "Whole Latte Love",
-        "config": "Stainless Steel / No Accents",
-        "promo": true,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085101596726"
-      },
-      "compatibility": [
-        {
-          "relation": "58mm commercial baskets/tampers fit the group; lug pattern still matters for third-party portafilters",
-          "evidence_level": "third-party",
-          "source": "Whole Latte Love E24 listing: 58mm portafilter and group head"
-        },
-        {
-          "relation": "No simultaneous brew + steam (single boiler)",
-          "evidence_level": "third-party",
-          "source": "Whole Latte Love E24 specs: Number of Boilers 1"
-        }
-      ],
-      "fit": {
-        "who_for": "Owners ready to add manual control and move into the 58mm accessory ecosystem at the lowest machine price here.",
-        "who_not": "Do not buy it for fewer steps or automatic milk; it adds manual work, and steaming waits for the boiler to change temperature.",
-        "limits": [
-          "Single boiler: brew/steam sequential with a temperature changeover",
-          "No PID or shot timer listed in retailer specs",
-          "Manual milk only"
-        ],
-        "solves": [
-          "54mm accessory dead end",
-          "Plastic-feeling entry machines",
-          "Upgrade path into standard 58mm parts"
-        ]
-      },
-      "alternatives": [
-        "rancilio-silvia",
-        "profitec-go"
-      ],
-      "related_articles": [
-        "/58mm-accessories",
-        "/bambino-800",
-        "/simultaneous-brew-steam"
-      ],
-      "sources": [
-        {
-          "label": "Whole Latte Love Gaggia Classic Pro E24 listing and spec table",
-          "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085101596726",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "heating",
-            "portafilter_mm",
-            "tank size",
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "breville-barista-express",
-      "brand": "Breville",
-      "model": "the Barista Express (BES870)",
-      "category": "machine",
-      "us_sku_or_variant": "BES870XL / BES870 brushed stainless",
-      "status": "current US model",
-      "aliases": [
-        "Barista Express",
-        "BES870"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 12.4,
-          "d": 13.1,
-          "h": 15.9
-        },
-        "clearance_notes": "Breville lists 15.9 x 13.1 x 12.4 in (W x D x H) but the tall axis is the height in retailer tables (12.5 W x 13.8 D x 15.9 H); plan for about 15.9 in of height plus bean-hopper filling room. Axis order in Breville's listing appears transposed.",
-        "heating": "Thermocoil with PID (single path, sequential brew/steam)",
-        "portafilter_mm": 54,
-        "tank_access": "67 fl oz (2 L) removable tank; removal direction not verified",
-        "grinder_type": "Built-in conical burr grinder, 16 settings, 250 g hopper",
-        "burr": "Steel conical (built-in)",
-        "milk": "Manual 360-degree swivel steam wand",
-        "built_in_grinder": true,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
-            "w": 12.4,
-            "d": 13.1,
-            "h": 15.9,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 12.4,
-          "d": 13.1,
-          "h": 15.9
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "67 fl oz (2 L) removable tank; removal direction not verified"
-        }
-      },
-      "price": {
-        "amount_usd": 699.95,
-        "merchant": "Breville US (list price)",
-        "config": "BES870 brushed stainless",
-        "promo": false,
-        "source_date": "2026-10-26",
-        "reviewed_date": "2026-12-24",
-        "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
-      },
-      "compatibility": [
-        {
-          "relation": "Breville 54mm baskets/accessories fit; 58mm tools do not transfer",
-          "evidence_level": "official",
-          "source": "Breville US 54mm basket page lists BES870"
-        },
-        {
-          "relation": "Built-in grinder cannot be upgraded separately; a better external grinder bypasses it",
-          "evidence_level": "third-party",
-          "source": "Breville BES870 integrated-grinder design"
-        }
-      ],
-      "fit": {
-        "who_for": "First-setup buyers who want one box that grinds, brews and steams manually, with nothing else to buy on day one.",
-        "who_not": "Do not buy it if grind adjustment resolution is already your limiter; 16 settings is the ceiling you would be buying into.",
-        "limits": [
-          "16 grind settings on the built-in grinder",
-          "Sequential steam; manual milk",
-          "Tall body plus hopper filling under cabinets"
-        ],
-        "solves": [
-          "Separate grinder purchase",
-          "Dosing transfer mess (grinds into the portafilter)",
-          "One-footprint setup"
-        ]
-      },
-      "alternatives": [
-        "breville-barista-pro",
-        "breville-bambino-plus"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/machines",
-        "/counter-clearance"
-      ],
-      "sources": [
-        {
-          "label": "Barista Express vs Pro from Breville US pages/manuals",
-          "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "grinder settings",
-            "portafilter_mm",
-            "dimensions_in",
-            "price"
-          ]
-        },
-        {
-          "label": "Breville US 54mm basket compatibility list",
-          "url": "https://www.breville.com/en-us/product/sp0001518",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "breville-barista-pro",
-      "brand": "Breville",
-      "model": "the Barista Pro (BES878)",
-      "category": "machine",
-      "us_sku_or_variant": "BES878BSS1BUS1 (brushed stainless)",
-      "status": "current US model",
-      "aliases": [
-        "Barista Pro",
-        "BES878"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 13.1,
-          "d": 13.8,
-          "h": 16.1
-        },
-        "clearance_notes": "Breville lists 16.1 x 13.8 x 13.1 in (W x D x H); as with the Express the tall axis behaves as height in retailer use, so plan for about 16.1 in plus hopper-filling room and verify against the exact SKU before ordering for a low cabinet run.",
-        "heating": "ThermoJet with PID (single path, sequential brew/steam), ready in about 3 seconds per Breville",
-        "portafilter_mm": 54,
-        "tank_access": "67 fl oz (2 L) removable tank; removal direction not verified",
-        "grinder_type": "Built-in conical burr grinder, 30 settings, 250 g hopper",
-        "burr": "Hardened steel conical, Baratza European Precision Burrs per Breville",
-        "milk": "Manual steam wand (not automatic, despite the price)",
-        "built_in_grinder": true,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
-            "w": 13.1,
-            "d": 13.8,
-            "h": 16.1,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 13.1,
-          "d": 13.8,
-          "h": 16.1
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "67 fl oz (2 L) removable tank; removal direction not verified"
-        }
-      },
-      "price": {
-        "amount_usd": 849.95,
-        "merchant": "Breville US (list price)",
-        "config": "BES878 brushed stainless",
-        "promo": false,
-        "source_date": "2026-10-26",
-        "reviewed_date": "2026-12-24",
-        "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
-      },
-      "compatibility": [
-        {
-          "relation": "Breville 54mm baskets/accessories fit; 58mm tools do not transfer",
-          "evidence_level": "official",
-          "source": "Breville US 54mm basket page lists BES878"
-        },
-        {
-          "relation": "Milk texturing is manual; automatic milk requires a different model (e.g. Bambino Plus)",
-          "evidence_level": "official",
-          "source": "Breville BES878 milk-texturing field reads manual"
-        }
-      ],
-      "fit": {
-        "who_for": "One-box buyers who want faster heat-up and finer grind steps than the Express and will steam milk by hand.",
-        "who_not": "Do not buy it expecting automatic milk or simultaneous steam; neither is in this machine.",
-        "limits": [
-          "Manual milk at a premium price",
-          "Sequential steam",
-          "Built-in grinder ceiling (30 settings) and tall body"
-        ],
-        "solves": [
-          "Slow heat-up in an all-in-one",
-          "Coarse grind steps of the Express",
-          "Display/timer-guided workflow"
-        ]
-      },
-      "alternatives": [
-        "breville-barista-express",
-        "breville-bambino-plus"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/simultaneous-brew-steam",
-        "/machines"
-      ],
-      "sources": [
-        {
-          "label": "Barista Express vs Pro from Breville US pages/manuals",
-          "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "grinder settings",
-            "portafilter_mm",
-            "dimensions_in",
-            "price"
-          ]
-        },
-        {
-          "label": "Breville US 54mm basket compatibility list",
-          "url": "https://www.breville.com/en-us/product/sp0001518",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "delonghi-dedica-arte",
-      "brand": "De'Longhi",
-      "model": "Dedica Arte (EC885M)",
-      "category": "machine",
-      "us_sku_or_variant": "EC885M",
-      "status": "current US model",
-      "aliases": [
-        "Dedica Arte",
-        "EC885",
-        "Dedica"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 5.9,
-          "d": 13,
-          "h": 12
-        },
-        "clearance_notes": "15 cm (5.9 in) wide per De'Longhi; 149 x 330 x 305 mm technical data. Tank fills from the top or back, so low cabinets still need pull-forward room.",
-        "heating": "Thermoblock (single path, sequential brew/steam), about 40 seconds to brew temperature per De'Longhi",
-        "portafilter_mm": 51,
-        "tank_access": "1.1 L removable tank, fill from top or back",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual MyLatteArt steam wand",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Whole Latte Love listing 5.9 x 13 x 12 in, agreeing with De'Longhi 149 x 330 x 305 mm technical data",
-            "w": 5.9,
-            "d": 13,
-            "h": 12,
-            "date_checked": "2026-12-28"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 5.9,
-          "d": 13,
-          "h": 12
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "recorded",
-          "evidence_level": "third-party",
-          "note": "1.1 L removable tank, fill from top or back"
-        }
-      },
-      "price": {
-        "amount_usd": 299.95,
-        "merchant": "Whole Latte Love (US retailer, direct listing)",
-        "config": "EC885M",
-        "promo": false,
-        "source_date": "2026-12-28",
-        "reviewed_date": "2026-12-28",
-        "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine"
-      },
-      "compatibility": [
-        {
-          "relation": "51mm De'Longhi baskets/tamper fit; 54mm and 58mm tools do not transfer",
-          "evidence_level": "official",
-          "source": "De'Longhi DLSC080 51mm tamper compatibility statement"
-        },
-        {
-          "relation": "Pressurized (double-wall) baskets forgive pre-ground coffee and entry grinders",
-          "evidence_level": "third-party",
-          "source": "Dedica Arte specification summaries of included baskets"
-        }
-      ],
-      "fit": {
-        "who_for": "Very narrow counters where width, not budget, is the binding constraint, and beginners using pressurized baskets.",
-        "who_not": "Do not buy it as a platform for accessory upgrades; the 51mm ecosystem is the thinnest here.",
-        "limits": [
-          "51mm portafilter, small dose",
-          "Sequential steam; manual milk",
-          "1.1 L tank refills often"
-        ],
-        "solves": [
-          "Counter gaps no other machine fits",
-          "Fast thermoblock start",
-          "Forgiving pressurized-basket shots"
-        ]
-      },
-      "alternatives": [
-        "breville-bambino",
-        "gaggia-classic-pro-e24"
-      ],
-      "related_articles": [
-        "/counter-clearance",
-        "/fit-checker",
-        "/machines"
-      ],
-      "sources": [
-        {
-          "label": "Whole Latte Love Dedica Arte EC885M listing - price, dimensions, tank",
-          "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine",
-          "date_checked": "2026-12-28",
-          "fields": [
-            "dimensions_in",
-            "heating",
-            "portafilter_mm",
-            "tank size",
-            "price"
-          ]
-        },
-        {
-          "label": "Dedica review summarizing De'Longhi specification sheet",
-          "url": "https://bestelectricproducts.com/espresso-machines/delonghi-dedica-arte",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "tank_access",
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "profitec-go",
-      "brand": "Profitec",
-      "model": "GO (original)",
-      "category": "machine",
-      "us_sku_or_variant": "Original GO (Pro 100); GO 2.0 is a separate newer variant",
-      "status": "current US model; GO 2.0 also listed by US dealers",
-      "aliases": [
-        "Profitec Go",
-        "Pro 100"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 8.25,
-          "d": 14.5,
-          "h": 14.9
-        },
-        "clearance_notes": "US retailer dimensions 8.25 x 14.5 x 14.9 in; Profitec manual figures differ slightly (about 8.3 x 13.3 x 15.0 in, deeper with portafilter). Plan against the larger depth. Tank access direction not verified.",
-        "heating": "Single boiler, 0.4 L eco-brass, PID (dual-use: brew or steam, sequential)",
-        "portafilter_mm": 58,
-        "tank_access": "2.8 L reservoir; removal direction not verified",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual steam wand",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
-            "w": 8.25,
-            "d": 14.5,
-            "h": 14.9,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 8.25,
-          "d": 14.5,
-          "h": 14.9
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "2.8 L reservoir; removal direction not verified"
-        }
-      },
-      "price": {
-        "amount_usd": 1099,
-        "merchant": "Clive Coffee (via Samba Coffee price check)",
-        "config": "Original GO",
-        "promo": true,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "http://samba.coffee/espresso-machines/profitec-go-original"
-      },
-      "compatibility": [
-        {
-          "relation": "58mm Profitec portafilter accessories fit; precision tamper diameter (58.4/58.5mm) is a separate measurement",
-          "evidence_level": "official",
-          "source": "Profitec accessory specification for 58mm funnel fit"
-        },
-        {
-          "relation": "No simultaneous brew + steam (single boiler)",
-          "evidence_level": "third-party",
-          "source": "US dealer spec tables: single boiler dual-use"
-        }
-      ],
-      "fit": {
-        "who_for": "Espresso-first owners who want factory PID, a shot timer and 58mm tooling without modifying a cheaper machine.",
-        "who_not": "Do not buy it to steam while brewing, or if the milk queue is your main frustration.",
-        "limits": [
-          "Single boiler sequential steam",
-          "Premium price for a single boiler",
-          "Confirm original GO vs GO 2.0 before ordering; prices and boiler size differ"
-        ],
-        "solves": [
-          "Temperature guesswork (PID from the factory)",
-          "58mm accessory compatibility",
-          "Compact prosumer footprint"
-        ]
-      },
-      "alternatives": [
-        "rancilio-silvia",
-        "lelit-marax"
-      ],
-      "related_articles": [
-        "/58mm-accessories",
-        "/simultaneous-brew-steam",
-        "/three-year-cost"
-      ],
-      "sources": [
-        {
-          "label": "Profitec GO original specs and US price check",
-          "url": "http://samba.coffee/espresso-machines/profitec-go-original",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "portafilter_mm",
-            "tank size",
-            "price"
-          ]
-        },
-        {
-          "label": "Whole Latte Love Profitec GO listing",
-          "url": "https://www.wholelattelove.com/products/profitec-go-espresso-machine?variant=43046169247798",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "heating"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "rancilio-silvia",
-      "brand": "Rancilio",
-      "model": "Silvia M (V6)",
-      "category": "machine",
-      "us_sku_or_variant": "Silvia M V6, stainless",
-      "status": "current US model",
-      "aliases": [
-        "Silvia",
-        "Silvia M",
-        "Silvia V6"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 9.2,
-          "d": 11.4,
-          "h": 13.4
-        },
-        "clearance_notes": "North American spec-sheet size 9.2 x 11.4 x 13.4 in; some retailers round to 9 x 11 x 13.5 in. Tank access direction not verified from an official source.",
-        "heating": "Single boiler, 0.3 L insulated brass, thermostat control (no PID), dual-use sequential brew/steam",
-        "portafilter_mm": 58,
-        "tank_access": "2 L internal reservoir; removal direction not verified",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual articulating steam wand",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
-            "w": 9.2,
-            "d": 11.4,
-            "h": 13.4,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 9.2,
-          "d": 11.4,
-          "h": 13.4
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "2 L internal reservoir; removal direction not verified"
-        }
-      },
-      "price": {
-        "amount_usd": 995,
-        "merchant": "1st-line Equipment",
-        "config": "Silvia M V6 stainless",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/"
-      },
-      "compatibility": [
-        {
-          "relation": "58mm commercial baskets/tampers fit the group",
-          "evidence_level": "third-party",
-          "source": "US retailer Silvia M specifications: 58mm portafilter"
-        },
-        {
-          "relation": "No simultaneous brew + steam; boiler must change temperature between brew and steam",
-          "evidence_level": "third-party",
-          "source": "Single-boiler dual-use design in retailer specs"
-        }
-      ],
-      "fit": {
-        "who_for": "Owners who value a heavy, serviceable, mostly mechanical 58mm machine and mostly drink espresso.",
-        "who_not": "Do not buy it for temperature precision out of the box or fast back-to-back milk drinks; stock control is a thermostat.",
-        "limits": [
-          "Thermostat temperature surfing; no PID",
-          "Slow brew-to-steam changeover",
-          "High US price next to the Gaggia E24"
-        ],
-        "solves": [
-          "Flimsy entry-machine feel",
-          "58mm commercial parts ecosystem",
-          "Long service life and parts availability"
-        ]
-      },
-      "alternatives": [
-        "profitec-go",
-        "gaggia-classic-pro-e24"
-      ],
-      "related_articles": [
-        "/58mm-accessories",
-        "/simultaneous-brew-steam",
-        "/three-year-cost"
-      ],
-      "sources": [
-        {
-          "label": "1st-line Rancilio Silvia M listing and specifications",
-          "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "portafilter_mm",
-            "tank size",
-            "price"
-          ]
-        },
-        {
-          "label": "Silvia review citing Rancilio North America spec sheet",
-          "url": "https://espressocomparison.com/rancilio-silvia-review.html",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "heating"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "lelit-marax",
-      "brand": "Lelit",
-      "model": "MaraX (PL62X)",
-      "category": "machine",
-      "us_sku_or_variant": "PL62X, stainless (US 120V)",
-      "status": "current US model",
-      "aliases": [
-        "Mara X",
-        "PL62X"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 8.7,
-          "d": 16.25,
-          "h": 13.75
-        },
-        "clearance_notes": "Seattle Coffee Gear lists 8.7 x 16.25 x 13.75 in; Lelit technical data (225 x 520 x 355 mm) implies a much larger depth, likely including handle/lever travel. Plan against the larger depth and verify the exact variant. Tank placement can change depth per one US dealer.",
-        "heating": "Heat exchanger, 1.8 L stainless boiler, L58E (E61-family) group; simultaneous brew + steam",
-        "portafilter_mm": 58,
-        "tank_access": "2.5 L removable reservoir; removal direction not verified",
-        "grinder_type": null,
-        "burr": null,
-        "milk": "Manual insulated steam wand, usable while brewing",
-        "built_in_grinder": false,
-        "dimension_records": [
-          {
-            "source_type": "retailer",
-            "label": "Single recorded source (see source record below)",
-            "w": 8.7,
-            "d": 16.25,
-            "h": 13.75,
-            "date_checked": "2026-12-24"
-          }
-        ],
-        "planning_dimensions_in": {
-          "w": 8.7,
-          "d": 16.25,
-          "h": 13.75
-        },
-        "dimension_conflict": false,
-        "tank_removal": {
-          "direction": "unknown",
-          "evidence_level": "unknown",
-          "note": "2.5 L removable reservoir; removal direction not verified"
-        }
-      },
-      "price": {
-        "amount_usd": 1699.95,
-        "merchant": "Seattle Coffee Gear",
-        "config": "PL62X stainless",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?mkwid=s-dc_pcrid__pkw__pmt_e_slid__product_ESE558L0040&msclkid=52c5437801411776c92525dbd21a63b1&pgrid=1241349688042207&ptaid=pla-2329384103618826&variant=47157186789683"
-      },
-      "compatibility": [
-        {
-          "relation": "58mm Lelit58 barista accessories fit the L58E group; E61-family handle/lug fit still varies by maker",
-          "evidence_level": "official",
-          "source": "Lelit MaraX model page: L58E group and 58mm tool interface"
-        },
-        {
-          "relation": "Simultaneous brew + steam is supported (heat exchanger)",
-          "evidence_level": "third-party",
-          "source": "US dealer MaraX specifications"
-        }
-      ],
-      "fit": {
-        "who_for": "Households making several milk drinks in a row who want simultaneous steam in a narrow prosumer body.",
-        "who_not": "Do not buy it for a 3-second start; heat-up is roughly 24 minutes to stable brewing temperature per Lelit.",
-        "limits": [
-          "Long warm-up (about 24 minutes)",
-          "Depth figures conflict between sources; measure before ordering",
-          "Premium price; manual milk"
-        ],
-        "solves": [
-          "Milk-drink queue (brew and steam together)",
-          "58mm accessory ecosystem",
-          "Temperature management without a cooling-flush routine"
-        ]
-      },
-      "alternatives": [
-        "profitec-go",
-        "rancilio-silvia"
-      ],
-      "related_articles": [
-        "/simultaneous-brew-steam",
-        "/58mm-accessories",
-        "/counter-clearance"
-      ],
-      "sources": [
-        {
-          "label": "Seattle Coffee Gear Lelit Mara X listing",
-          "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?mkwid=s-dc_pcrid__pkw__pmt_e_slid__product_ESE558L0040&msclkid=52c5437801411776c92525dbd21a63b1&pgrid=1241349688042207&ptaid=pla-2329384103618826&variant=47157186789683",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "heating",
-            "portafilter_mm",
-            "price"
-          ]
-        },
-        {
-          "label": "Lelit MaraX specs and price check",
-          "url": "https://samba.coffee/espresso-machines/lelit-marax",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "heating",
-            "tank size",
-            "dimensions conflict note"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "baratza-encore-esp",
-      "brand": "Baratza",
-      "model": "Encore ESP",
-      "category": "grinder",
-      "us_sku_or_variant": "ZCG495 (black/white)",
-      "status": "current US model",
-      "aliases": [
-        "Encore ESP"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 4.75,
-          "d": 6.3,
-          "h": 13.75
-        },
-        "clearance_notes": "13.75 in tall with hopper; check cabinet clearance plus lid removal for bean filling.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Hopper-fed, stepped adjustment with espresso-range fine steps",
-        "burr": "40mm M2 conical steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 199.95,
-        "merchant": "Seattle Coffee Gear (existing site reference price)",
-        "config": "ZCG495 black",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
-      },
-      "compatibility": [
-        {
-          "relation": "Grinds for 54mm and 58mm baskets alike; dose transfer is by grounds bin, not a portafilter fork",
-          "evidence_level": "third-party",
-          "source": "Seattle Coffee Gear Encore ESP listing"
-        }
-      ],
-      "fit": {
-        "who_for": "Bambino owners fixing a grind ceiling first, and households that also brew filter coffee.",
-        "who_not": "Do not buy it if you want stepless micro-adjustment or single-dose bean switching with near-zero retention.",
-        "limits": [
-          "Stepped adjustment, not stepless",
-          "Hopper workflow; retention when switching beans",
-          "Tall with hopper under low cabinets"
-        ],
-        "solves": [
-          "Sour/bitter swings from coarse grind steps",
-          "Espresso plus filter range in one grinder",
-          "Reference-price upgrade path in our allocator case"
-        ]
-      },
-      "alternatives": [
-        "fellow-opus",
-        "turin-df54"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/bambino-800",
-        "/sour-bitter-troubleshooting"
-      ],
-      "sources": [
-        {
-          "label": "Seattle Coffee Gear Baratza Encore ESP listing",
-          "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "fellow-opus",
-      "brand": "Fellow",
-      "model": "Opus Conical Burr Grinder",
-      "category": "grinder",
-      "us_sku_or_variant": "Opus (original, 40mm); Opus 2 is a separate newer model",
-      "status": "current US model; verify generation before ordering",
-      "aliases": [
-        "Opus"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 5.1,
-          "d": 8.3,
-          "h": 10.5
-        },
-        "clearance_notes": "Short 10.5 in height suits low cabinets; 110 g load bin fills from the top.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Load-bin (up to 110 g), 41+ stepped settings with inner micro-adjustment ring",
-        "burr": "40mm C6-40 conical steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 199.95,
-        "merchant": "Seattle Coffee Gear comparison table / Amazon US",
-        "config": "Opus original",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
-      },
-      "compatibility": [
-        {
-          "relation": "Catch-cup dosing suits any basket size; no portafilter fork",
-          "evidence_level": "third-party",
-          "source": "Fellow Opus specification summaries"
-        }
-      ],
-      "fit": {
-        "who_for": "Small kitchens that need a short grinder covering espresso through cold brew.",
-        "who_not": "Do not buy it expecting stepless espresso adjustment; the outer ring is stepped with an inner micro ring.",
-        "limits": [
-          "Stepped main adjustment",
-          "Small 110 g load bin",
-          "Confirm original Opus vs Opus 2; burrs and adjustment differ"
-        ],
-        "solves": [
-          "Cabinet-height limits",
-          "One grinder for espresso and filter",
-          "Compact footprint"
-        ]
-      },
-      "alternatives": [
-        "baratza-encore-esp",
-        "breville-smart-grinder-pro"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/counter-clearance",
-        "/sour-bitter-troubleshooting"
-      ],
-      "sources": [
-        {
-          "label": "Fellow Opus specifications (dimensions, burrs, settings)",
-          "url": "https://nektar.ca/en/products/moulin-fellow-opus-noir-mat?pr_prod_strat=e5_desc&pr_rec_id=81f435619&pr_rec_pid=9961206219036&pr_ref_pid=4696854888523&pr_request_id=65122ff1-4f38-4e33-9903-f258501163ff-1797786901&pr_seq=uniform",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type"
-          ]
-        },
-        {
-          "label": "Seattle Coffee Gear grinder comparison table (US price)",
-          "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "turin-df54",
-      "brand": "Turin",
-      "model": "DF54 Single Dose Flat Burr Grinder",
-      "category": "grinder",
-      "us_sku_or_variant": "DF54 V4.1 (US 110-120V)",
-      "status": "current US model; version numbers change, verify before ordering",
-      "aliases": [
-        "DF54"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 4.5,
-          "d": 7,
-          "h": 12
-        },
-        "clearance_notes": "Retailer dimensions are approximate (about 4.5 x 7 x 12 in); allow bellows/lid room on top for single dosing.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Single-dose, stepless adjustment, dosing cup",
-        "burr": "54mm flat steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 212,
-        "merchant": "Cliff & Pebble",
-        "config": "DF54 V4.1 stainless burrs",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder?pr_prod_strat=collection_fallback&pr_rec_id=77c5e29eb&pr_rec_pid=10210035433745&pr_ref_pid=9658311868689&pr_request_id=30ab7813-b9de-4849-bc34-27e2505859cd-1796075187&pr_seq=uniform"
-      },
-      "compatibility": [
-        {
-          "relation": "Dosing-cup workflow suits 54mm and 58mm baskets; cup-to-basket transfer is manual",
-          "evidence_level": "third-party",
-          "source": "Cliff & Pebble DF54 listing"
-        }
-      ],
-      "fit": {
-        "who_for": "Owners who weigh each dose, switch beans, and want stepless flat-burr adjustment near the Encore ESP price.",
-        "who_not": "Do not buy it for hopper convenience or timed one-button mornings; every dose is weighed.",
-        "limits": [
-          "Single-dose workflow only",
-          "Approximate published dimensions",
-          "Version (V4.1) matters; confirm what ships"
-        ],
-        "solves": [
-          "Grind-step ceiling (stepless)",
-          "Bean switching without hopper retention",
-          "Flat-burr clarity at an entry price"
-        ]
-      },
-      "alternatives": [
-        "baratza-encore-esp",
-        "niche-zero"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/sour-bitter-troubleshooting",
-        "/bambino-800"
-      ],
-      "sources": [
-        {
-          "label": "Cliff & Pebble Turin DF54 V4.1 listing",
-          "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder?pr_prod_strat=collection_fallback&pr_rec_id=77c5e29eb&pr_rec_pid=10210035433745&pr_ref_pid=9658311868689&pr_request_id=30ab7813-b9de-4849-bc34-27e2505859cd-1796075187&pr_seq=uniform",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type",
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "eureka-mignon-notte",
-      "brand": "Eureka",
-      "model": "Mignon Notte",
-      "category": "grinder",
-      "us_sku_or_variant": "Mignon Notte, black (US)",
-      "status": "current US model; one retailer listed pre-order shipping Jan 2027 at check time",
-      "aliases": [
-        "Notte",
-        "Mignon Manuale (EU name)"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 5,
-          "d": 5.5,
-          "h": 13
-        },
-        "clearance_notes": "Seattle Coffee Gear lists 5 x 5.5 x 13 in; other sources give depth near 7.1 in including the fork. Plan against the larger depth.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Hopper-fed (5.5 oz hopper), stepless micrometric adjustment, manual portafilter switch",
-        "burr": "50mm flat steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 279,
-        "merchant": "Seattle Coffee Gear",
-        "config": "Mignon Notte black",
-        "promo": true,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black"
-      },
-      "compatibility": [
-        {
-          "relation": "Grinds straight into the portafilter on its fork; basket size does not change the grind path",
-          "evidence_level": "third-party",
-          "source": "Seattle Coffee Gear Mignon Notte listing"
-        }
-      ],
-      "fit": {
-        "who_for": "Espresso-only households that want stepless flat burrs and a hopper, at the lowest Mignon price.",
-        "who_not": "Do not buy it for filter brewing range or timed dosing; it is espresso-focused and manual-only.",
-        "limits": [
-          "Manual dosing, no timer or display",
-          "Espresso-focused range",
-          "Small 5.5 oz hopper"
-        ],
-        "solves": [
-          "Stepped-adjustment ceiling",
-          "Narrow counter width",
-          "Direct-to-portafilter dosing"
-        ]
-      },
-      "alternatives": [
-        "eureka-mignon-specialita",
-        "turin-df54"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/sour-bitter-troubleshooting",
-        "/grinders"
-      ],
-      "sources": [
-        {
-          "label": "Seattle Coffee Gear Eureka Mignon Notte listing",
-          "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type",
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "eureka-mignon-specialita",
-      "brand": "Eureka",
-      "model": "Mignon Specialita",
-      "category": "grinder",
-      "us_sku_or_variant": "Mignon Specialita (US 110-120V), color-dependent pricing",
-      "status": "current US model",
-      "aliases": [
-        "Specialita",
-        "Specialità"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 4.72,
-          "d": 7.08,
-          "h": 13.78
-        },
-        "clearance_notes": "Whole Latte Love dimensions 4.72 x 7.08 x 13.78 in; some retailers list depth as 5.6 in (body only). Plan against 7.08 in including the fork.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Hopper-fed (about 10.6-12 oz hopper), stepless adjustment, programmable touchscreen timed dosing",
-        "burr": "55mm flat hardened steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 549,
-        "merchant": "Majesty Coffee / Whole Latte Love (color-dependent)",
-        "config": "Black/red/white; chrome listed higher",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://cliffandpebble.com/products/eureka-mignon-specialita-coffee-grinder?pr_prod_strat=collection_fallback&pr_rec_id=e44ab217c&pr_rec_pid=1567440961607&pr_ref_pid=10420462682385&pr_request_id=07c558b8-9f7b-470c-bdbe-992d93d874c1-1795630205&pr_seq=uniform"
-      },
-      "compatibility": [
-        {
-          "relation": "Timed dosing straight into the portafilter; setting is preserved when the top burr is removed for cleaning (bottom-burr adjustment)",
-          "evidence_level": "third-party",
-          "source": "US retailer Specialita specifications"
-        }
-      ],
-      "fit": {
-        "who_for": "One-coffee households that want quiet, timed, repeatable hopper dosing with stepless adjustment.",
-        "who_not": "Do not buy it for single-dose bean rotation; the hopper and retention work against switching.",
-        "limits": [
-          "Hopper workflow; bean switching is wasteful",
-          "Espresso-focused range",
-          "Price varies by color"
-        ],
-        "solves": [
-          "Dose repeatability (timed presets)",
-          "Grind noise (insulated case)",
-          "Stepped-adjustment ceiling"
-        ]
-      },
-      "alternatives": [
-        "eureka-mignon-notte",
-        "niche-zero"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/grinders",
-        "/three-year-cost"
-      ],
-      "sources": [
-        {
-          "label": "Whole Latte Love Eureka Mignon Specialita listing",
-          "url": "https://www.wholelattelove.com/collections/brew-at-home/products/eureka-mignon-specialita-espresso-grinder?variant=42854181371958",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type"
-          ]
-        },
-        {
-          "label": "Cliff & Pebble Eureka Mignon Specialita listing (price)",
-          "url": "https://cliffandpebble.com/products/eureka-mignon-specialita-coffee-grinder?pr_prod_strat=collection_fallback&pr_rec_id=e44ab217c&pr_rec_pid=1567440961607&pr_ref_pid=10420462682385&pr_request_id=07c558b8-9f7b-470c-bdbe-992d93d874c1-1795630205&pr_seq=uniform",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "price",
-            "burr"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "niche-zero",
-      "brand": "Niche",
-      "model": "Zero",
-      "category": "grinder",
-      "us_sku_or_variant": "White/black, US plug 110V (direct from Niche)",
-      "status": "current; sold direct, batch shipping",
-      "aliases": [
-        "Niche Zero"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 4.8,
-          "d": 8.3,
-          "h": 12.2
-        },
-        "clearance_notes": "122 x 211 x 311 mm per Niche; 435 mm (17.1 in) tall with the lid upright, so low cabinets need lid room or a pull-forward.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Single-dose, stepless dial, no hopper",
-        "burr": "63mm conical steel",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 689,
-        "merchant": "Niche direct (US pricing; shipping and local taxes/duties may apply)",
-        "config": "White or black, US plug",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US"
-      },
-      "compatibility": [
-        {
-          "relation": "Doses into a cup for transfer to any basket size; no portafilter fork",
-          "evidence_level": "official",
-          "source": "Niche Zero product page workflow description"
-        }
-      ],
-      "fit": {
-        "who_for": "Single-dose households rotating beans who want stepless adjustment and low retention without a hopper.",
-        "who_not": "Do not buy it for timed hopper convenience, and check the landed US cost (shipping/duties) before comparing prices.",
-        "limits": [
-          "Weigh every dose; no timer or hopper",
-          "Direct-sale shipping and possible duties on top of the listed price",
-          "Lid-upright height under cabinets"
-        ],
-        "solves": [
-          "Retention when switching beans",
-          "Stepped-adjustment ceiling",
-          "Espresso-to-filter range in one dial"
-        ]
-      },
-      "alternatives": [
-        "turin-df54",
-        "eureka-mignon-specialita"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/grinders",
-        "/three-year-cost"
-      ],
-      "sources": [
-        {
-          "label": "Niche Zero official product page (US pricing)",
-          "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type",
-            "price"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
-    },
-    {
-      "id": "breville-smart-grinder-pro",
-      "brand": "Breville",
-      "model": "the Smart Grinder Pro (BCG820)",
-      "category": "grinder",
-      "us_sku_or_variant": "BCG820BSSXL (brushed stainless)",
-      "status": "current US model",
-      "aliases": [
-        "Smart Grinder Pro",
-        "BCG820"
-      ],
-      "specs": {
-        "dimensions_in": {
-          "w": 6.25,
-          "d": 8.5,
-          "h": 15.25
-        },
-        "clearance_notes": "Retailer dimensions 6.25 x 8.5 x 15.25 in; Breville's own listing transposes width/depth (8.5 x 6.3 x 15.3 in). Either way it is about 15.3 in tall: check cabinet clearance and hopper filling.",
-        "heating": null,
-        "portafilter_mm": null,
-        "tank_access": null,
-        "grinder_type": "Hopper-fed (18 oz locking hopper), 60 stepped settings, timed dosing in 0.2-second steps",
-        "burr": "40mm conical stainless steel, adjustable upper burr",
-        "milk": null,
-        "built_in_grinder": null
-      },
-      "price": {
-        "amount_usd": 199.95,
-        "merchant": "Whole Latte Love",
-        "config": "BCG820 brushed stainless",
-        "promo": false,
-        "source_date": "2026-12-24",
-        "reviewed_date": "2026-12-24",
-        "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822"
-      },
-      "compatibility": [
-        {
-          "relation": "Includes 50-54mm and 58mm portafilter cradles for hands-free grinding into either basket size",
-          "evidence_level": "third-party",
-          "source": "Whole Latte Love BCG820 listing of included cradles"
-        }
-      ],
-      "fit": {
-        "who_for": "Households brewing espresso and filter coffee that want timed dosing and portafilter cradles at the reference price.",
-        "who_not": "Do not buy it if espresso micro-adjustment is the goal; settings are stepped and only part of the range is espresso.",
-        "limits": [
-          "Stepped adjustment",
-          "Tall body (about 15.3 in)",
-          "Hopper retention when switching beans"
-        ],
-        "solves": [
-          "Timed repeatable dosing",
-          "Espresso plus filter range",
-          "Hands-free grinding into 54mm or 58mm portafilters"
-        ]
-      },
-      "alternatives": [
-        "baratza-encore-esp",
-        "fellow-opus"
-      ],
-      "related_articles": [
-        "/grinder-guide",
-        "/grinders",
-        "/sour-bitter-troubleshooting"
-      ],
-      "sources": [
-        {
-          "label": "Whole Latte Love Breville Smart Grinder Pro listing",
-          "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822",
-          "date_checked": "2026-12-24",
-          "fields": [
-            "dimensions_in",
-            "burr",
-            "grinder_type",
-            "price",
-            "compatibility"
-          ]
-        }
-      ],
-      "url": "https://homeespressoplan.com/planner",
-      "source_date": "2026-12-24"
+    "dimension_conflict": true,
+    "tank_removal": {
+     "direction": "rear/top",
+     "evidence_level": "third-party",
+     "note": "Rear tank lifts up and out; needs headroom or pull-forward."
     }
-  ],
-  "site": "HomeEspressoPlan",
-  "url": "https://homeespressoplan.com/",
-  "license": "CC BY 4.0 — attribute HomeEspressoPlan with a link to https://homeespressoplan.com/",
-  "api_version": "1.1.0",
-  "formula_version": "1.0.0",
-  "data_updated": "2026-12-24",
-  "prices": "Dated reference prices from named sources, not live retailer prices; check the retailer before buying."
+   },
+   "price": {
+    "amount_usd": 299.95,
+    "merchant": "Breville US list price (via third-party summary — not read directly from Breville)",
+    "config": "BES450 brushed stainless",
+    "promo": false,
+    "source_date": "2026-12-01",
+    "reviewed_date": "2026-12-24",
+    "url": "https://express-coffee.com/gear/bambino-bes450/"
+   },
+   "compatibility": [
+    {
+     "relation": "Verified item only: Breville 54mm single/dual-wall baskets — Breville US basket page (SP0001518) lists BES450 under Works With. Other 54mm accessories are not verified item by item; 58mm tools do not transfer",
+     "evidence_level": "official",
+     "source": "Breville US 54mm basket product page lists BES450 under Works With"
+    },
+    {
+     "relation": "Simultaneous brew + steam is not available; milk is steamed after the shot",
+     "evidence_level": "official",
+     "source": "Breville ThermoJet single-path design as described on the BES450 page"
+    }
+   ],
+   "fit": {
+    "who_for": "Existing owners who want fast heat-up and manual milk in a narrow body, and anyone keeping a Bambino while upgrading the grinder first.",
+    "who_not": "Do not buy it to end a back-to-back milk-drink queue, or if you want 58mm accessories to carry to your next machine.",
+    "limits": [
+     "Sequential steam: brew, then steam",
+     "54mm accessory ecosystem, not 58mm",
+     "No built-in grinder; budget for one separately"
+    ],
+    "solves": [
+     "Slow warm-up",
+     "Tight counter width",
+     "Manual milk control at a low machine price"
+    ]
+   },
+   "alternatives": [
+    "breville-bambino-plus",
+    "delonghi-dedica-arte"
+   ],
+   "related_articles": [
+    "/bambino-800",
+    "/bambino-upgrade-path",
+    "/counter-clearance"
+   ],
+   "sources": [
+    {
+     "label": "Breville US Bambino specifications via Express Coffee summary of Breville US specs",
+     "url": "https://express-coffee.com/gear/bambino-bes450/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "portafilter_mm",
+      "price",
+      "dimensions conflict note"
+     ]
+    },
+    {
+     "label": "Compact-machine comparison citing Breville dimensions and rear tank",
+     "url": "https://caffro.com/best-compact-espresso-machine/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "tank_access",
+      "dimensions_in"
+     ]
+    },
+    {
+     "label": "Breville US 54mm basket compatibility list",
+     "url": "https://www.breville.com/en-us/product/sp0001518",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "breville-bambino-plus",
+   "brand": "Breville",
+   "model": "the Bambino Plus (BES500)",
+   "category": "machine",
+   "us_sku_or_variant": "BES500 (brushed stainless)",
+   "status": "current US model",
+   "aliases": [
+    "Bambino Plus",
+    "BES500"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 7.4,
+     "d": 11.9,
+     "h": 14.3
+    },
+    "clearance_notes": "Breville lists 11.9 x 7.4 x 14.3 in; third-party measurements put height near 12 in, so plan against the taller listed figure until you can measure the exact SKU. Tank removal direction not verified from an official source.",
+    "heating": "ThermoJet (single path, sequential brew/steam), PID, ready in about 3 seconds per Breville",
+    "portafilter_mm": 54,
+    "tank_access": "Removable tank, 64 fl oz (1.9 L); removal direction not verified",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Automatic hands-free texturing (3 temperatures x 3 foam levels) with manual override; supplied jug required for auto mode",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "manufacturer",
+      "label": "Breville listed 11.9 x 7.4 x 14.3 in (D x W x H as recorded)",
+      "w": 7.4,
+      "d": 11.9,
+      "h": 14.3,
+      "date_checked": "2026-12-24"
+     },
+     {
+      "source_type": "third-party",
+      "label": "Earlier fit-checker / third-party measurement near 12.2 in high, 12.7 in deep (provisional)",
+      "w": null,
+      "d": 12.7,
+      "h": 12.2,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 7.4,
+     "d": 12.7,
+     "h": 14.3
+    },
+    "dimension_conflict": true,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "Tank removal direction not verified from an official source; refill and daily operation cannot be confirmed from our records."
+    }
+   },
+   "price": {
+    "amount_usd": 499.95,
+    "merchant": "Seattle Coffee Gear (list price; promotions may differ)",
+    "config": "BES500 brushed stainless",
+    "promo": false,
+    "source_date": null,
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
+    "source_date_note": "Source price date unknown — the retailer listing does not publish one; last reviewed 2026-12-24"
+   },
+   "compatibility": [
+    {
+     "relation": "Verified item only: Breville 54mm single/dual-wall baskets — Breville US basket page (SP0001518) lists BES500 under Works With. Other 54mm accessories are not verified item by item; 58mm tools do not transfer",
+     "evidence_level": "official",
+     "source": "Breville US 54mm basket page lists BES500"
+    },
+    {
+     "relation": "Automatic milk is not simultaneous brew + steam",
+     "evidence_level": "official",
+     "source": "Breville BES500 automatic texturing description; single ThermoJet path"
+    }
+   ],
+   "fit": {
+    "who_for": "Milk-drink households who want hands-free texturing without learning manual steaming, in a compact body.",
+    "who_not": "Do not buy it expecting to brew and steam at the same time, or as a step toward 58mm accessories.",
+    "limits": [
+     "Sequential steam despite automatic milk",
+     "Auto mode needs the supplied jug on the sensor",
+     "54mm ecosystem; no built-in grinder"
+    ],
+    "solves": [
+     "Manual steaming skill barrier",
+     "Inconsistent milk temperature",
+     "Fast weekday milk drinks"
+    ]
+   },
+   "alternatives": [
+    "breville-bambino",
+    "breville-barista-pro"
+   ],
+   "related_articles": [
+    "/bambino-800",
+    "/simultaneous-brew-steam",
+    "/bambino-upgrade-path"
+   ],
+   "sources": [
+    {
+     "label": "Bambino vs Bambino Plus from Breville US pages/manuals",
+     "url": "https://espressoexplained.com/breville-bambino-vs-bambino-plus/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "portafilter_mm",
+      "tank size",
+      "dimensions_in"
+     ]
+    },
+    {
+     "label": "Seattle Coffee Gear Bambino Plus listing (reference price)",
+     "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "price"
+     ]
+    },
+    {
+     "label": "Breville US 54mm basket compatibility list",
+     "url": "https://www.breville.com/en-us/product/sp0001518",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "gaggia-classic-pro-e24",
+   "brand": "Gaggia",
+   "model": "Classic Pro E24",
+   "category": "machine",
+   "us_sku_or_variant": "Stainless Steel / No Accents (Whole Latte Love SKU 67268)",
+   "status": "current US model",
+   "aliases": [
+    "Gaggia Classic Pro",
+    "Classic E24",
+    "GCP E24"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 8.0,
+     "d": 9.5,
+     "h": 14.2
+    },
+    "clearance_notes": "Retailer depth of 9.5 in is body depth; allow extra for the portafilter handle and drip-tray pull. Tank access direction not verified from an official source. Planning height 15.5 in is a historical provisional value from an earlier in-house record, not independent third-party evidence; official-manual verification pending.",
+    "heating": "Single brass boiler (dual-use: brew or steam, sequential)",
+    "portafilter_mm": 58,
+    "tank_access": "72 fl oz reservoir; removal direction not verified",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual professional steam wand",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Whole Latte Love listing dimensions",
+      "w": 8.0,
+      "d": 9.5,
+      "h": 14.2,
+      "date_checked": "2026-12-24"
+     },
+     {
+      "source_type": "historical-provisional",
+      "label": "Historical provisional value 15.5 in high from an earlier in-house fit-checker record — NOT independent third-party evidence; pending official-manual verification",
+      "w": null,
+      "d": 9.5,
+      "h": 15.5,
+      "date_checked": "2026-12-24",
+      "evidence_note": "No independently checkable original source on file; conservative planning assumption only until the official manual is verified."
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 8.0,
+     "d": 9.5,
+     "h": 15.5
+    },
+    "dimension_conflict": true,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "Tank access direction not verified from an official source; refill and daily operation cannot be confirmed from our records."
+    }
+   },
+   "price": {
+    "amount_usd": 499.0,
+    "merchant": "Whole Latte Love",
+    "config": "Stainless Steel / No Accents",
+    "promo": true,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085101596726"
+   },
+   "compatibility": [
+    {
+     "relation": "58mm commercial baskets/tampers fit the group; lug pattern still matters for third-party portafilters",
+     "evidence_level": "third-party",
+     "source": "Whole Latte Love E24 listing: 58mm portafilter and group head"
+    },
+    {
+     "relation": "No simultaneous brew + steam (single boiler)",
+     "evidence_level": "third-party",
+     "source": "Whole Latte Love E24 specs: Number of Boilers 1"
+    }
+   ],
+   "fit": {
+    "who_for": "Owners ready to add manual control and move into the 58mm accessory ecosystem at the lowest machine price here.",
+    "who_not": "Do not buy it for fewer steps or automatic milk; it adds manual work, and steaming waits for the boiler to change temperature.",
+    "limits": [
+     "Single boiler: brew/steam sequential with a temperature changeover",
+     "No PID or shot timer listed in retailer specs",
+     "Manual milk only"
+    ],
+    "solves": [
+     "54mm accessory dead end",
+     "Plastic-feeling entry machines",
+     "Upgrade path into standard 58mm parts"
+    ]
+   },
+   "alternatives": [
+    "rancilio-silvia",
+    "profitec-go"
+   ],
+   "related_articles": [
+    "/58mm-accessories",
+    "/bambino-800",
+    "/simultaneous-brew-steam"
+   ],
+   "sources": [
+    {
+     "label": "Whole Latte Love Gaggia Classic Pro E24 listing and spec table",
+     "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085101596726",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "heating",
+      "portafilter_mm",
+      "tank size",
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "breville-barista-express",
+   "brand": "Breville",
+   "model": "the Barista Express (BES870)",
+   "category": "machine",
+   "us_sku_or_variant": "BES870XL / BES870 brushed stainless",
+   "status": "current US model",
+   "aliases": [
+    "Barista Express",
+    "BES870"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 12.4,
+     "d": 13.1,
+     "h": 15.9
+    },
+    "clearance_notes": "Breville lists 15.9 x 13.1 x 12.4 in (W x D x H) but the tall axis is the height in retailer tables (12.5 W x 13.8 D x 15.9 H); plan for about 15.9 in of height plus bean-hopper filling room. Axis order in Breville's listing appears transposed.",
+    "heating": "Thermocoil with PID (single path, sequential brew/steam)",
+    "portafilter_mm": 54,
+    "tank_access": "67 fl oz (2 L) removable tank; removal direction not verified",
+    "grinder_type": "Built-in conical burr grinder, 16 settings, 250 g hopper",
+    "burr": "Steel conical (built-in)",
+    "milk": "Manual 360-degree swivel steam wand",
+    "built_in_grinder": true,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Single recorded source (see source record below)",
+      "w": 12.4,
+      "d": 13.1,
+      "h": 15.9,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 12.4,
+     "d": 13.1,
+     "h": 15.9
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "67 fl oz (2 L) removable tank; removal direction not verified"
+    }
+   },
+   "price": {
+    "amount_usd": 699.95,
+    "merchant": "Breville US (list price)",
+    "config": "BES870 brushed stainless",
+    "promo": false,
+    "source_date": "2026-10-26",
+    "reviewed_date": "2026-12-24",
+    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
+   },
+   "compatibility": [
+    {
+     "relation": "Breville 54mm baskets/accessories fit; 58mm tools do not transfer",
+     "evidence_level": "official",
+     "source": "Breville US 54mm basket page lists BES870"
+    },
+    {
+     "relation": "Built-in grinder cannot be upgraded separately; a better external grinder bypasses it",
+     "evidence_level": "third-party",
+     "source": "Breville BES870 integrated-grinder design"
+    }
+   ],
+   "fit": {
+    "who_for": "First-setup buyers who want one box that grinds, brews and steams manually, with nothing else to buy on day one.",
+    "who_not": "Do not buy it if grind adjustment resolution is already your limiter; 16 settings is the ceiling you would be buying into.",
+    "limits": [
+     "16 grind settings on the built-in grinder",
+     "Sequential steam; manual milk",
+     "Tall body plus hopper filling under cabinets"
+    ],
+    "solves": [
+     "Separate grinder purchase",
+     "Dosing transfer mess (grinds into the portafilter)",
+     "One-footprint setup"
+    ]
+   },
+   "alternatives": [
+    "breville-barista-pro",
+    "breville-bambino-plus"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/machines",
+    "/counter-clearance"
+   ],
+   "sources": [
+    {
+     "label": "Barista Express vs Pro from Breville US pages/manuals",
+     "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "grinder settings",
+      "portafilter_mm",
+      "dimensions_in",
+      "price"
+     ]
+    },
+    {
+     "label": "Breville US 54mm basket compatibility list",
+     "url": "https://www.breville.com/en-us/product/sp0001518",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "breville-barista-pro",
+   "brand": "Breville",
+   "model": "the Barista Pro (BES878)",
+   "category": "machine",
+   "us_sku_or_variant": "BES878BSS1BUS1 (brushed stainless)",
+   "status": "current US model",
+   "aliases": [
+    "Barista Pro",
+    "BES878"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 13.1,
+     "d": 13.8,
+     "h": 16.1
+    },
+    "clearance_notes": "Breville lists 16.1 x 13.8 x 13.1 in (W x D x H); as with the Express the tall axis behaves as height in retailer use, so plan for about 16.1 in plus hopper-filling room and verify against the exact SKU before ordering for a low cabinet run.",
+    "heating": "ThermoJet with PID (single path, sequential brew/steam), ready in about 3 seconds per Breville",
+    "portafilter_mm": 54,
+    "tank_access": "67 fl oz (2 L) removable tank; removal direction not verified",
+    "grinder_type": "Built-in conical burr grinder, 30 settings, 250 g hopper",
+    "burr": "Hardened steel conical, Baratza European Precision Burrs per Breville",
+    "milk": "Manual steam wand (not automatic, despite the price)",
+    "built_in_grinder": true,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Single recorded source (see source record below)",
+      "w": 13.1,
+      "d": 13.8,
+      "h": 16.1,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 13.1,
+     "d": 13.8,
+     "h": 16.1
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "67 fl oz (2 L) removable tank; removal direction not verified"
+    }
+   },
+   "price": {
+    "amount_usd": 849.95,
+    "merchant": "Breville US (list price)",
+    "config": "BES878 brushed stainless",
+    "promo": false,
+    "source_date": "2026-10-26",
+    "reviewed_date": "2026-12-24",
+    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
+   },
+   "compatibility": [
+    {
+     "relation": "Breville 54mm baskets/accessories fit; 58mm tools do not transfer",
+     "evidence_level": "official",
+     "source": "Breville US 54mm basket page lists BES878"
+    },
+    {
+     "relation": "Milk texturing is manual; automatic milk requires a different model (e.g. Bambino Plus)",
+     "evidence_level": "official",
+     "source": "Breville BES878 milk-texturing field reads manual"
+    }
+   ],
+   "fit": {
+    "who_for": "One-box buyers who want faster heat-up and finer grind steps than the Express and will steam milk by hand.",
+    "who_not": "Do not buy it expecting automatic milk or simultaneous steam; neither is in this machine.",
+    "limits": [
+     "Manual milk at a premium price",
+     "Sequential steam",
+     "Built-in grinder ceiling (30 settings) and tall body"
+    ],
+    "solves": [
+     "Slow heat-up in an all-in-one",
+     "Coarse grind steps of the Express",
+     "Display/timer-guided workflow"
+    ]
+   },
+   "alternatives": [
+    "breville-barista-express",
+    "breville-bambino-plus"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/simultaneous-brew-steam",
+    "/machines"
+   ],
+   "sources": [
+    {
+     "label": "Barista Express vs Pro from Breville US pages/manuals",
+     "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "grinder settings",
+      "portafilter_mm",
+      "dimensions_in",
+      "price"
+     ]
+    },
+    {
+     "label": "Breville US 54mm basket compatibility list",
+     "url": "https://www.breville.com/en-us/product/sp0001518",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "delonghi-dedica-arte",
+   "brand": "De'Longhi",
+   "model": "Dedica Arte (EC885M)",
+   "category": "machine",
+   "us_sku_or_variant": "EC885M",
+   "status": "current US model",
+   "aliases": [
+    "Dedica Arte",
+    "EC885",
+    "Dedica"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 5.9,
+     "d": 13.0,
+     "h": 12.0
+    },
+    "clearance_notes": "15 cm (5.9 in) wide per De'Longhi; 149 x 330 x 305 mm technical data. Tank fills from the top or back, so low cabinets still need pull-forward room.",
+    "heating": "Thermoblock (single path, sequential brew/steam), about 40 seconds to brew temperature per De'Longhi",
+    "portafilter_mm": 51,
+    "tank_access": "1.1 L removable tank, fill from top or back",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual MyLatteArt steam wand",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Whole Latte Love listing 5.9 x 13 x 12 in, agreeing with De'Longhi 149 x 330 x 305 mm technical data",
+      "w": 5.9,
+      "d": 13.0,
+      "h": 12.0,
+      "date_checked": "2026-12-28"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 5.9,
+     "d": 13.0,
+     "h": 12.0
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "recorded",
+     "evidence_level": "third-party",
+     "note": "1.1 L removable tank, fill from top or back"
+    }
+   },
+   "price": {
+    "amount_usd": 299.95,
+    "merchant": "Whole Latte Love (US retailer, direct listing)",
+    "config": "EC885M",
+    "promo": false,
+    "source_date": "2026-12-28",
+    "reviewed_date": "2026-12-28",
+    "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine"
+   },
+   "compatibility": [
+    {
+     "relation": "51mm De'Longhi baskets/tamper fit; 54mm and 58mm tools do not transfer",
+     "evidence_level": "official",
+     "source": "De'Longhi DLSC080 51mm tamper compatibility statement"
+    },
+    {
+     "relation": "Pressurized (double-wall) baskets forgive pre-ground coffee and entry grinders",
+     "evidence_level": "third-party",
+     "source": "Dedica Arte specification summaries of included baskets"
+    }
+   ],
+   "fit": {
+    "who_for": "Very narrow counters where width, not budget, is the binding constraint, and beginners using pressurized baskets.",
+    "who_not": "Do not buy it as a platform for accessory upgrades; the 51mm ecosystem is the thinnest here.",
+    "limits": [
+     "51mm portafilter, small dose",
+     "Sequential steam; manual milk",
+     "1.1 L tank refills often"
+    ],
+    "solves": [
+     "Counter gaps no other machine fits",
+     "Fast thermoblock start",
+     "Forgiving pressurized-basket shots"
+    ]
+   },
+   "alternatives": [
+    "breville-bambino",
+    "gaggia-classic-pro-e24"
+   ],
+   "related_articles": [
+    "/counter-clearance",
+    "/fit-checker",
+    "/machines"
+   ],
+   "sources": [
+    {
+     "label": "Whole Latte Love Dedica Arte EC885M listing - price, dimensions, tank",
+     "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine",
+     "date_checked": "2026-12-28",
+     "fields": [
+      "dimensions_in",
+      "heating",
+      "portafilter_mm",
+      "tank size",
+      "price"
+     ]
+    },
+    {
+     "label": "Dedica review summarizing De'Longhi specification sheet",
+     "url": "https://bestelectricproducts.com/espresso-machines/delonghi-dedica-arte",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "tank_access",
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "profitec-go",
+   "brand": "Profitec",
+   "model": "GO (original)",
+   "category": "machine",
+   "us_sku_or_variant": "Original GO (Pro 100); GO 2.0 is a separate newer variant",
+   "status": "current US model; GO 2.0 also listed by US dealers",
+   "aliases": [
+    "Profitec Go",
+    "Pro 100"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 8.25,
+     "d": 14.5,
+     "h": 14.9
+    },
+    "clearance_notes": "US retailer dimensions 8.25 x 14.5 x 14.9 in; Profitec manual figures differ slightly (about 8.3 x 13.3 x 15.0 in, deeper with portafilter). Plan against the larger depth. Tank access direction not verified.",
+    "heating": "Single boiler, 0.4 L eco-brass, PID (dual-use: brew or steam, sequential)",
+    "portafilter_mm": 58,
+    "tank_access": "2.8 L reservoir; removal direction not verified",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual steam wand",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Single recorded source (see source record below)",
+      "w": 8.25,
+      "d": 14.5,
+      "h": 14.9,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 8.25,
+     "d": 14.5,
+     "h": 14.9
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "2.8 L reservoir; removal direction not verified"
+    }
+   },
+   "price": {
+    "amount_usd": 1099.0,
+    "merchant": "Clive Coffee (via Samba Coffee price check)",
+    "config": "Original GO",
+    "promo": true,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "http://samba.coffee/espresso-machines/profitec-go-original"
+   },
+   "compatibility": [
+    {
+     "relation": "58mm Profitec portafilter accessories fit; precision tamper diameter (58.4/58.5mm) is a separate measurement",
+     "evidence_level": "official",
+     "source": "Profitec accessory specification for 58mm funnel fit"
+    },
+    {
+     "relation": "No simultaneous brew + steam (single boiler)",
+     "evidence_level": "third-party",
+     "source": "US dealer spec tables: single boiler dual-use"
+    }
+   ],
+   "fit": {
+    "who_for": "Espresso-first owners who want factory PID, a shot timer and 58mm tooling without modifying a cheaper machine.",
+    "who_not": "Do not buy it to steam while brewing, or if the milk queue is your main frustration.",
+    "limits": [
+     "Single boiler sequential steam",
+     "Premium price for a single boiler",
+     "Confirm original GO vs GO 2.0 before ordering; prices and boiler size differ"
+    ],
+    "solves": [
+     "Temperature guesswork (PID from the factory)",
+     "58mm accessory compatibility",
+     "Compact prosumer footprint"
+    ]
+   },
+   "alternatives": [
+    "rancilio-silvia",
+    "lelit-marax"
+   ],
+   "related_articles": [
+    "/58mm-accessories",
+    "/simultaneous-brew-steam",
+    "/three-year-cost"
+   ],
+   "sources": [
+    {
+     "label": "Profitec GO original specs and US price check",
+     "url": "http://samba.coffee/espresso-machines/profitec-go-original",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "portafilter_mm",
+      "tank size",
+      "price"
+     ]
+    },
+    {
+     "label": "Whole Latte Love Profitec GO listing",
+     "url": "https://www.wholelattelove.com/products/profitec-go-espresso-machine?variant=43046169247798",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "heating"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "rancilio-silvia",
+   "brand": "Rancilio",
+   "model": "Silvia M (V6)",
+   "category": "machine",
+   "us_sku_or_variant": "Silvia M V6, stainless",
+   "status": "current US model",
+   "aliases": [
+    "Silvia",
+    "Silvia M",
+    "Silvia V6"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 9.2,
+     "d": 11.4,
+     "h": 13.4
+    },
+    "clearance_notes": "North American spec-sheet size 9.2 x 11.4 x 13.4 in; some retailers round to 9 x 11 x 13.5 in. Tank access direction not verified from an official source.",
+    "heating": "Single boiler, 0.3 L insulated brass, thermostat control (no PID), dual-use sequential brew/steam",
+    "portafilter_mm": 58,
+    "tank_access": "2 L internal reservoir; removal direction not verified",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual articulating steam wand",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Single recorded source (see source record below)",
+      "w": 9.2,
+      "d": 11.4,
+      "h": 13.4,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 9.2,
+     "d": 11.4,
+     "h": 13.4
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "2 L internal reservoir; removal direction not verified"
+    }
+   },
+   "price": {
+    "amount_usd": 995.0,
+    "merchant": "1st-line Equipment",
+    "config": "Silvia M V6 stainless",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/"
+   },
+   "compatibility": [
+    {
+     "relation": "58mm commercial baskets/tampers fit the group",
+     "evidence_level": "third-party",
+     "source": "US retailer Silvia M specifications: 58mm portafilter"
+    },
+    {
+     "relation": "No simultaneous brew + steam; boiler must change temperature between brew and steam",
+     "evidence_level": "third-party",
+     "source": "Single-boiler dual-use design in retailer specs"
+    }
+   ],
+   "fit": {
+    "who_for": "Owners who value a heavy, serviceable, mostly mechanical 58mm machine and mostly drink espresso.",
+    "who_not": "Do not buy it for temperature precision out of the box or fast back-to-back milk drinks; stock control is a thermostat.",
+    "limits": [
+     "Thermostat temperature surfing; no PID",
+     "Slow brew-to-steam changeover",
+     "High US price next to the Gaggia E24"
+    ],
+    "solves": [
+     "Flimsy entry-machine feel",
+     "58mm commercial parts ecosystem",
+     "Long service life and parts availability"
+    ]
+   },
+   "alternatives": [
+    "profitec-go",
+    "gaggia-classic-pro-e24"
+   ],
+   "related_articles": [
+    "/58mm-accessories",
+    "/simultaneous-brew-steam",
+    "/three-year-cost"
+   ],
+   "sources": [
+    {
+     "label": "1st-line Rancilio Silvia M listing and specifications",
+     "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "portafilter_mm",
+      "tank size",
+      "price"
+     ]
+    },
+    {
+     "label": "Silvia review citing Rancilio North America spec sheet",
+     "url": "https://espressocomparison.com/rancilio-silvia-review.html",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "heating"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "lelit-marax",
+   "brand": "Lelit",
+   "model": "MaraX (PL62X)",
+   "category": "machine",
+   "us_sku_or_variant": "PL62X, stainless (US 120V)",
+   "status": "current US model",
+   "aliases": [
+    "Mara X",
+    "PL62X"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 8.7,
+     "d": 16.25,
+     "h": 13.75
+    },
+    "clearance_notes": "Seattle Coffee Gear lists 8.7 x 16.25 x 13.75 in; Lelit technical data (225 x 520 x 355 mm) implies a much larger depth, likely including handle/lever travel. Plan against the larger depth and verify the exact variant. Tank placement can change depth per one US dealer.",
+    "heating": "Heat exchanger, 1.8 L stainless boiler, L58E (E61-family) group; simultaneous brew + steam",
+    "portafilter_mm": 58,
+    "tank_access": "2.5 L removable reservoir; removal direction not verified",
+    "grinder_type": null,
+    "burr": null,
+    "milk": "Manual insulated steam wand, usable while brewing",
+    "built_in_grinder": false,
+    "dimension_records": [
+     {
+      "source_type": "retailer",
+      "label": "Single recorded source (see source record below)",
+      "w": 8.7,
+      "d": 16.25,
+      "h": 13.75,
+      "date_checked": "2026-12-24"
+     }
+    ],
+    "planning_dimensions_in": {
+     "w": 8.7,
+     "d": 16.25,
+     "h": 13.75
+    },
+    "dimension_conflict": false,
+    "tank_removal": {
+     "direction": "unknown",
+     "evidence_level": "unknown",
+     "note": "2.5 L removable reservoir; removal direction not verified"
+    }
+   },
+   "price": {
+    "amount_usd": 1699.95,
+    "merchant": "Seattle Coffee Gear",
+    "config": "PL62X stainless",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?mkwid=s-dc_pcrid__pkw__pmt_e_slid__product_ESE558L0040&msclkid=52c5437801411776c92525dbd21a63b1&pgrid=1241349688042207&ptaid=pla-2329384103618826&variant=47157186789683"
+   },
+   "compatibility": [
+    {
+     "relation": "58mm Lelit58 barista accessories fit the L58E group; E61-family handle/lug fit still varies by maker",
+     "evidence_level": "official",
+     "source": "Lelit MaraX model page: L58E group and 58mm tool interface"
+    },
+    {
+     "relation": "Simultaneous brew + steam is supported (heat exchanger)",
+     "evidence_level": "third-party",
+     "source": "US dealer MaraX specifications"
+    }
+   ],
+   "fit": {
+    "who_for": "Households making several milk drinks in a row who want simultaneous steam in a narrow prosumer body.",
+    "who_not": "Do not buy it for a 3-second start; heat-up is roughly 24 minutes to stable brewing temperature per Lelit.",
+    "limits": [
+     "Long warm-up (about 24 minutes)",
+     "Depth figures conflict between sources; measure before ordering",
+     "Premium price; manual milk"
+    ],
+    "solves": [
+     "Milk-drink queue (brew and steam together)",
+     "58mm accessory ecosystem",
+     "Temperature management without a cooling-flush routine"
+    ]
+   },
+   "alternatives": [
+    "profitec-go",
+    "rancilio-silvia"
+   ],
+   "related_articles": [
+    "/simultaneous-brew-steam",
+    "/58mm-accessories",
+    "/counter-clearance"
+   ],
+   "sources": [
+    {
+     "label": "Seattle Coffee Gear Lelit Mara X listing",
+     "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?mkwid=s-dc_pcrid__pkw__pmt_e_slid__product_ESE558L0040&msclkid=52c5437801411776c92525dbd21a63b1&pgrid=1241349688042207&ptaid=pla-2329384103618826&variant=47157186789683",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "heating",
+      "portafilter_mm",
+      "price"
+     ]
+    },
+    {
+     "label": "Lelit MaraX specs and price check",
+     "url": "https://samba.coffee/espresso-machines/lelit-marax",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "heating",
+      "tank size",
+      "dimensions conflict note"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "baratza-encore-esp",
+   "brand": "Baratza",
+   "model": "Encore ESP",
+   "category": "grinder",
+   "us_sku_or_variant": "ZCG495 (black/white)",
+   "status": "current US model",
+   "aliases": [
+    "Encore ESP"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 4.75,
+     "d": 6.3,
+     "h": 13.75
+    },
+    "clearance_notes": "13.75 in tall with hopper; check cabinet clearance plus lid removal for bean filling.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Hopper-fed, stepped adjustment with espresso-range fine steps",
+    "burr": "40mm M2 conical steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 199.95,
+    "merchant": "Seattle Coffee Gear (existing site reference price)",
+    "config": "ZCG495 black",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
+   },
+   "compatibility": [
+    {
+     "relation": "Grinds for 54mm and 58mm baskets alike; dose transfer is by grounds bin, not a portafilter fork",
+     "evidence_level": "third-party",
+     "source": "Seattle Coffee Gear Encore ESP listing"
+    }
+   ],
+   "fit": {
+    "who_for": "Bambino owners fixing a grind ceiling first, and households that also brew filter coffee.",
+    "who_not": "Do not buy it if you want stepless micro-adjustment or single-dose bean switching with near-zero retention.",
+    "limits": [
+     "Stepped adjustment, not stepless",
+     "Hopper workflow; retention when switching beans",
+     "Tall with hopper under low cabinets"
+    ],
+    "solves": [
+     "Sour/bitter swings from coarse grind steps",
+     "Espresso plus filter range in one grinder",
+     "Reference-price upgrade path in our allocator case"
+    ]
+   },
+   "alternatives": [
+    "fellow-opus",
+    "turin-df54"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/bambino-800",
+    "/sour-bitter-troubleshooting"
+   ],
+   "sources": [
+    {
+     "label": "Seattle Coffee Gear Baratza Encore ESP listing",
+     "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "fellow-opus",
+   "brand": "Fellow",
+   "model": "Opus Conical Burr Grinder",
+   "category": "grinder",
+   "us_sku_or_variant": "Opus (original, 40mm); Opus 2 is a separate newer model",
+   "status": "current US model; verify generation before ordering",
+   "aliases": [
+    "Opus"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 5.1,
+     "d": 8.3,
+     "h": 10.5
+    },
+    "clearance_notes": "Short 10.5 in height suits low cabinets; 110 g load bin fills from the top.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Load-bin (up to 110 g), 41+ stepped settings with inner micro-adjustment ring",
+    "burr": "40mm C6-40 conical steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 199.95,
+    "merchant": "Seattle Coffee Gear comparison table / Amazon US",
+    "config": "Opus original",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
+   },
+   "compatibility": [
+    {
+     "relation": "Catch-cup dosing suits any basket size; no portafilter fork",
+     "evidence_level": "third-party",
+     "source": "Fellow Opus specification summaries"
+    }
+   ],
+   "fit": {
+    "who_for": "Small kitchens that need a short grinder covering espresso through cold brew.",
+    "who_not": "Do not buy it expecting stepless espresso adjustment; the outer ring is stepped with an inner micro ring.",
+    "limits": [
+     "Stepped main adjustment",
+     "Small 110 g load bin",
+     "Confirm original Opus vs Opus 2; burrs and adjustment differ"
+    ],
+    "solves": [
+     "Cabinet-height limits",
+     "One grinder for espresso and filter",
+     "Compact footprint"
+    ]
+   },
+   "alternatives": [
+    "baratza-encore-esp",
+    "breville-smart-grinder-pro"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/counter-clearance",
+    "/sour-bitter-troubleshooting"
+   ],
+   "sources": [
+    {
+     "label": "Fellow Opus specifications (dimensions, burrs, settings)",
+     "url": "https://nektar.ca/en/products/moulin-fellow-opus-noir-mat?pr_prod_strat=e5_desc&pr_rec_id=81f435619&pr_rec_pid=9961206219036&pr_ref_pid=4696854888523&pr_request_id=65122ff1-4f38-4e33-9903-f258501163ff-1797786901&pr_seq=uniform",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type"
+     ]
+    },
+    {
+     "label": "Seattle Coffee Gear grinder comparison table (US price)",
+     "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "turin-df54",
+   "brand": "Turin",
+   "model": "DF54 Single Dose Flat Burr Grinder",
+   "category": "grinder",
+   "us_sku_or_variant": "DF54 V4.1 (US 110-120V)",
+   "status": "current US model; version numbers change, verify before ordering",
+   "aliases": [
+    "DF54"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 4.5,
+     "d": 7.0,
+     "h": 12.0
+    },
+    "clearance_notes": "Retailer dimensions are approximate (about 4.5 x 7 x 12 in); allow bellows/lid room on top for single dosing.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Single-dose, stepless adjustment, dosing cup",
+    "burr": "54mm flat steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 212.0,
+    "merchant": "Cliff & Pebble",
+    "config": "DF54 V4.1 stainless burrs",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder?pr_prod_strat=collection_fallback&pr_rec_id=77c5e29eb&pr_rec_pid=10210035433745&pr_ref_pid=9658311868689&pr_request_id=30ab7813-b9de-4849-bc34-27e2505859cd-1796075187&pr_seq=uniform"
+   },
+   "compatibility": [
+    {
+     "relation": "Dosing-cup workflow suits 54mm and 58mm baskets; cup-to-basket transfer is manual",
+     "evidence_level": "third-party",
+     "source": "Cliff & Pebble DF54 listing"
+    }
+   ],
+   "fit": {
+    "who_for": "Owners who weigh each dose, switch beans, and want stepless flat-burr adjustment near the Encore ESP price.",
+    "who_not": "Do not buy it for hopper convenience or timed one-button mornings; every dose is weighed.",
+    "limits": [
+     "Single-dose workflow only",
+     "Approximate published dimensions",
+     "Version (V4.1) matters; confirm what ships"
+    ],
+    "solves": [
+     "Grind-step ceiling (stepless)",
+     "Bean switching without hopper retention",
+     "Flat-burr clarity at an entry price"
+    ]
+   },
+   "alternatives": [
+    "baratza-encore-esp",
+    "niche-zero"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/sour-bitter-troubleshooting",
+    "/bambino-800"
+   ],
+   "sources": [
+    {
+     "label": "Cliff & Pebble Turin DF54 V4.1 listing",
+     "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder?pr_prod_strat=collection_fallback&pr_rec_id=77c5e29eb&pr_rec_pid=10210035433745&pr_ref_pid=9658311868689&pr_request_id=30ab7813-b9de-4849-bc34-27e2505859cd-1796075187&pr_seq=uniform",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type",
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "eureka-mignon-notte",
+   "brand": "Eureka",
+   "model": "Mignon Notte",
+   "category": "grinder",
+   "us_sku_or_variant": "Mignon Notte, black (US)",
+   "status": "current US model; one retailer listed pre-order shipping Jan 2027 at check time",
+   "aliases": [
+    "Notte",
+    "Mignon Manuale (EU name)"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 5.0,
+     "d": 5.5,
+     "h": 13.0
+    },
+    "clearance_notes": "Seattle Coffee Gear lists 5 x 5.5 x 13 in; other sources give depth near 7.1 in including the fork. Plan against the larger depth.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Hopper-fed (5.5 oz hopper), stepless micrometric adjustment, manual portafilter switch",
+    "burr": "50mm flat steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 279.0,
+    "merchant": "Seattle Coffee Gear",
+    "config": "Mignon Notte black",
+    "promo": true,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black"
+   },
+   "compatibility": [
+    {
+     "relation": "Grinds straight into the portafilter on its fork; basket size does not change the grind path",
+     "evidence_level": "third-party",
+     "source": "Seattle Coffee Gear Mignon Notte listing"
+    }
+   ],
+   "fit": {
+    "who_for": "Espresso-only households that want stepless flat burrs and a hopper, at the lowest Mignon price.",
+    "who_not": "Do not buy it for filter brewing range or timed dosing; it is espresso-focused and manual-only.",
+    "limits": [
+     "Manual dosing, no timer or display",
+     "Espresso-focused range",
+     "Small 5.5 oz hopper"
+    ],
+    "solves": [
+     "Stepped-adjustment ceiling",
+     "Narrow counter width",
+     "Direct-to-portafilter dosing"
+    ]
+   },
+   "alternatives": [
+    "eureka-mignon-specialita",
+    "turin-df54"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/sour-bitter-troubleshooting",
+    "/grinders"
+   ],
+   "sources": [
+    {
+     "label": "Seattle Coffee Gear Eureka Mignon Notte listing",
+     "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type",
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "eureka-mignon-specialita",
+   "brand": "Eureka",
+   "model": "Mignon Specialita",
+   "category": "grinder",
+   "us_sku_or_variant": "Mignon Specialita (US 110-120V), color-dependent pricing",
+   "status": "current US model",
+   "aliases": [
+    "Specialita",
+    "Specialità"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 4.72,
+     "d": 7.08,
+     "h": 13.78
+    },
+    "clearance_notes": "Whole Latte Love dimensions 4.72 x 7.08 x 13.78 in; some retailers list depth as 5.6 in (body only). Plan against 7.08 in including the fork.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Hopper-fed (about 10.6-12 oz hopper), stepless adjustment, programmable touchscreen timed dosing",
+    "burr": "55mm flat hardened steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 549.0,
+    "merchant": "Majesty Coffee / Whole Latte Love (color-dependent)",
+    "config": "Black/red/white; chrome listed higher",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://cliffandpebble.com/products/eureka-mignon-specialita-coffee-grinder?pr_prod_strat=collection_fallback&pr_rec_id=e44ab217c&pr_rec_pid=1567440961607&pr_ref_pid=10420462682385&pr_request_id=07c558b8-9f7b-470c-bdbe-992d93d874c1-1795630205&pr_seq=uniform"
+   },
+   "compatibility": [
+    {
+     "relation": "Timed dosing straight into the portafilter; setting is preserved when the top burr is removed for cleaning (bottom-burr adjustment)",
+     "evidence_level": "third-party",
+     "source": "US retailer Specialita specifications"
+    }
+   ],
+   "fit": {
+    "who_for": "One-coffee households that want quiet, timed, repeatable hopper dosing with stepless adjustment.",
+    "who_not": "Do not buy it for single-dose bean rotation; the hopper and retention work against switching.",
+    "limits": [
+     "Hopper workflow; bean switching is wasteful",
+     "Espresso-focused range",
+     "Price varies by color"
+    ],
+    "solves": [
+     "Dose repeatability (timed presets)",
+     "Grind noise (insulated case)",
+     "Stepped-adjustment ceiling"
+    ]
+   },
+   "alternatives": [
+    "eureka-mignon-notte",
+    "niche-zero"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/grinders",
+    "/three-year-cost"
+   ],
+   "sources": [
+    {
+     "label": "Whole Latte Love Eureka Mignon Specialita listing",
+     "url": "https://www.wholelattelove.com/collections/brew-at-home/products/eureka-mignon-specialita-espresso-grinder?variant=42854181371958",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type"
+     ]
+    },
+    {
+     "label": "Cliff & Pebble Eureka Mignon Specialita listing (price)",
+     "url": "https://cliffandpebble.com/products/eureka-mignon-specialita-coffee-grinder?pr_prod_strat=collection_fallback&pr_rec_id=e44ab217c&pr_rec_pid=1567440961607&pr_ref_pid=10420462682385&pr_request_id=07c558b8-9f7b-470c-bdbe-992d93d874c1-1795630205&pr_seq=uniform",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "price",
+      "burr"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "niche-zero",
+   "brand": "Niche",
+   "model": "Zero",
+   "category": "grinder",
+   "us_sku_or_variant": "White/black, US plug 110V (direct from Niche)",
+   "status": "current; sold direct, batch shipping",
+   "aliases": [
+    "Niche Zero"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 4.8,
+     "d": 8.3,
+     "h": 12.2
+    },
+    "clearance_notes": "122 x 211 x 311 mm per Niche; 435 mm (17.1 in) tall with the lid upright, so low cabinets need lid room or a pull-forward.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Single-dose, stepless dial, no hopper",
+    "burr": "63mm conical steel",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 689.0,
+    "merchant": "Niche direct (US pricing; shipping and local taxes/duties may apply)",
+    "config": "White or black, US plug",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US"
+   },
+   "compatibility": [
+    {
+     "relation": "Doses into a cup for transfer to any basket size; no portafilter fork",
+     "evidence_level": "official",
+     "source": "Niche Zero product page workflow description"
+    }
+   ],
+   "fit": {
+    "who_for": "Single-dose households rotating beans who want stepless adjustment and low retention without a hopper.",
+    "who_not": "Do not buy it for timed hopper convenience, and check the landed US cost (shipping/duties) before comparing prices.",
+    "limits": [
+     "Weigh every dose; no timer or hopper",
+     "Direct-sale shipping and possible duties on top of the listed price",
+     "Lid-upright height under cabinets"
+    ],
+    "solves": [
+     "Retention when switching beans",
+     "Stepped-adjustment ceiling",
+     "Espresso-to-filter range in one dial"
+    ]
+   },
+   "alternatives": [
+    "turin-df54",
+    "eureka-mignon-specialita"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/grinders",
+    "/three-year-cost"
+   ],
+   "sources": [
+    {
+     "label": "Niche Zero official product page (US pricing)",
+     "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type",
+      "price"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  },
+  {
+   "id": "breville-smart-grinder-pro",
+   "brand": "Breville",
+   "model": "the Smart Grinder Pro (BCG820)",
+   "category": "grinder",
+   "us_sku_or_variant": "BCG820BSSXL (brushed stainless)",
+   "status": "current US model",
+   "aliases": [
+    "Smart Grinder Pro",
+    "BCG820"
+   ],
+   "specs": {
+    "dimensions_in": {
+     "w": 6.25,
+     "d": 8.5,
+     "h": 15.25
+    },
+    "clearance_notes": "Retailer dimensions 6.25 x 8.5 x 15.25 in; Breville's own listing transposes width/depth (8.5 x 6.3 x 15.3 in). Either way it is about 15.3 in tall: check cabinet clearance and hopper filling.",
+    "heating": null,
+    "portafilter_mm": null,
+    "tank_access": null,
+    "grinder_type": "Hopper-fed (18 oz locking hopper), 60 stepped settings, timed dosing in 0.2-second steps",
+    "burr": "40mm conical stainless steel, adjustable upper burr",
+    "milk": null,
+    "built_in_grinder": null
+   },
+   "price": {
+    "amount_usd": 199.95,
+    "merchant": "Whole Latte Love",
+    "config": "BCG820 brushed stainless",
+    "promo": false,
+    "source_date": "2026-12-24",
+    "reviewed_date": "2026-12-24",
+    "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822"
+   },
+   "compatibility": [
+    {
+     "relation": "Includes 50-54mm and 58mm portafilter cradles for hands-free grinding into either basket size",
+     "evidence_level": "third-party",
+     "source": "Whole Latte Love BCG820 listing of included cradles"
+    }
+   ],
+   "fit": {
+    "who_for": "Households brewing espresso and filter coffee that want timed dosing and portafilter cradles at the reference price.",
+    "who_not": "Do not buy it if espresso micro-adjustment is the goal; settings are stepped and only part of the range is espresso.",
+    "limits": [
+     "Stepped adjustment",
+     "Tall body (about 15.3 in)",
+     "Hopper retention when switching beans"
+    ],
+    "solves": [
+     "Timed repeatable dosing",
+     "Espresso plus filter range",
+     "Hands-free grinding into 54mm or 58mm portafilters"
+    ]
+   },
+   "alternatives": [
+    "baratza-encore-esp",
+    "fellow-opus"
+   ],
+   "related_articles": [
+    "/grinder-guide",
+    "/grinders",
+    "/sour-bitter-troubleshooting"
+   ],
+   "sources": [
+    {
+     "label": "Whole Latte Love Breville Smart Grinder Pro listing",
+     "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822",
+     "date_checked": "2026-12-24",
+     "fields": [
+      "dimensions_in",
+      "burr",
+      "grinder_type",
+      "price",
+      "compatibility"
+     ]
+    }
+   ],
+   "url": "https://homeespressoplan.com/planner",
+   "source_date": "2026-12-24"
+  }
+ ],
+ "data_updated": "2026-12-24",
+ "site": "HomeEspressoPlan",
+ "url": "https://homeespressoplan.com/"
 }
