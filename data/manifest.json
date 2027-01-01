@@ -8,18 +8,18 @@
   "budget planning"
  ],
  "license": "CC-BY-4.0",
- "version": "2026-12-31",
- "data_updated": "2026-12-24",
+ "version": "2027-01-01",
+ "data_updated": "2027-01-01",
  "records": {
   "devices": 16,
   "cases": 3,
-  "pages": 24,
-  "total": 43
+  "pages": 27,
+  "total": 46
  },
  "official_url": "https://homeespressoplan.com/",
  "api_url": "https://homeespressoplan.com/api/v1",
  "mcp_url": "https://homeespressoplan.com/api/mcp",
  "calculator_tool": "plan_budget",
- "sha256": "2d24e9ac6838cbc6707ab27658bee3863db4c8295266012598c4279fa7825612",
- "packaged": "2026-12-31"
+ "sha256": "70a7b75fe32b9bdbaa5d92e00115843939ab838a01bb34b57f5e757c8cbfccc7",
+ "packaged": "2027-01-01"
 }

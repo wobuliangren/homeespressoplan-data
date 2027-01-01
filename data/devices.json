@@ -69,8 +69,11 @@
     "config": "BES450 brushed stainless",
     "promo": false,
     "source_date": "2026-12-01",
-    "reviewed_date": "2026-12-24",
-    "url": "https://express-coffee.com/gear/bambino-bes450/"
+    "reviewed_date": "2027-01-01",
+    "url": "https://express-coffee.com/gear/bambino-bes450/",
+    "source_publisher": "Express Coffee",
+    "source_type": "third-party-summary",
+    "source_url": "https://express-coffee.com/gear/bambino-bes450/"
    },
    "compatibility": [
     {
@@ -138,7 +141,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "breville-bambino-plus",
@@ -200,10 +203,12 @@
     "merchant": "Seattle Coffee Gear (list price; promotions may differ)",
     "config": "BES500 brushed stainless",
     "promo": false,
-    "source_date": null,
-    "reviewed_date": "2026-12-24",
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
     "url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine",
-    "source_date_note": "Source price date unknown — the retailer listing does not publish one; last reviewed 2026-12-24"
+    "source_publisher": "seattlecoffeegear.com",
+    "source_type": "retailer",
+    "source_url": "https://www.seattlecoffeegear.com/products/breville-the-bambino-plus-espresso-machine"
    },
    "compatibility": [
     {
@@ -270,7 +275,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "gaggia-classic-pro-e24",
@@ -290,43 +295,44 @@
      "d": 9.5,
      "h": 14.2
     },
-    "clearance_notes": "Retailer depth of 9.5 in is body depth; allow extra for the portafilter handle and drip-tray pull. Tank access direction not verified from an official source. Planning height 15.5 in is a historical provisional value from an earlier in-house record, not independent third-party evidence; official-manual verification pending.",
+    "clearance_notes": "Body height is not usable clearance: allow headroom above the cup plate and room for steam-wand swing, plus extra depth for the portafilter handle and drip-tray pull. North America official dimensions 8 x 9.5 x 14.2 in (W x D x H); global official 20 x 27 x 35.5 cm (W x D x H, height about 14.0 in) — depth differs by region/measurement, check the exact SKU. Global tech info lists frontal water-tank and drip-tray removal; the North America page does not state tank direction, verify on the exact SKU.",
     "heating": "Single brass boiler (dual-use: brew or steam, sequential)",
     "portafilter_mm": 58,
-    "tank_access": "72 fl oz reservoir; removal direction not verified",
+    "tank_access": "72 fl oz reservoir; global tech info lists frontal removal, North America page does not state direction — verify exact SKU",
     "grinder_type": null,
     "burr": null,
     "milk": "Manual professional steam wand",
     "built_in_grinder": false,
     "dimension_records": [
      {
-      "source_type": "retailer",
-      "label": "Whole Latte Love listing dimensions",
+      "source_type": "official",
+      "label": "Gaggia North America Classic Pro E24 specifications (110-120V)",
       "w": 8.0,
       "d": 9.5,
       "h": 14.2,
-      "date_checked": "2026-12-24"
+      "date_checked": "2027-01-01",
+      "url": "https://www.gaggia-na.com/products/gaggia-classic-pro"
      },
      {
-      "source_type": "historical-provisional",
-      "label": "Historical provisional value 15.5 in high from an earlier in-house fit-checker record — NOT independent third-party evidence; pending official-manual verification",
-      "w": null,
-      "d": 9.5,
-      "h": 15.5,
-      "date_checked": "2026-12-24",
-      "evidence_note": "No independently checkable original source on file; conservative planning assumption only until the official manual is verified."
+      "source_type": "official",
+      "label": "Gaggia global New Classic E24 tech info: 20 x 35.5 x 27 cm (W x H x D)",
+      "w": 7.9,
+      "d": 10.6,
+      "h": 14.0,
+      "date_checked": "2027-01-01",
+      "url": "https://www.gaggia.com/manual-machines/new-classic-e24/"
      }
     ],
     "planning_dimensions_in": {
      "w": 8.0,
      "d": 9.5,
-     "h": 15.5
+     "h": 14.2
     },
-    "dimension_conflict": true,
+    "dimension_conflict": false,
     "tank_removal": {
-     "direction": "unknown",
-     "evidence_level": "unknown",
-     "note": "Tank access direction not verified from an official source; refill and daily operation cannot be confirmed from our records."
+     "direction": "frontal (global tech info); unconfirmed for North America SKU",
+     "evidence_level": "official-global",
+     "note": "Do not assume top access; verify tank removal on the exact regional SKU before planning cabinet clearance."
     }
    },
    "price": {
@@ -334,9 +340,12 @@
     "merchant": "Whole Latte Love",
     "config": "Stainless Steel / No Accents",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085101596726"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085100843062",
+    "source_publisher": "wholelattelove.com",
+    "source_type": "retailer",
+    "source_url": "https://www.wholelattelove.com/products/gaggia-classic-e24?variant=43085100843062"
    },
    "compatibility": [
     {
@@ -385,10 +394,28 @@
       "tank size",
       "price"
      ]
+    },
+    {
+     "label": "Gaggia North America Classic Pro E24 specifications",
+     "url": "https://www.gaggia-na.com/products/gaggia-classic-pro",
+     "date_checked": "2027-01-01",
+     "fields": [
+      "dimensions_in",
+      "tank size"
+     ]
+    },
+    {
+     "label": "Gaggia global New Classic E24 tech info",
+     "url": "https://www.gaggia.com/manual-machines/new-classic-e24/",
+     "date_checked": "2027-01-01",
+     "fields": [
+      "dimensions_in",
+      "tank_removal"
+     ]
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "breville-barista-express",
@@ -439,12 +466,15 @@
    },
    "price": {
     "amount_usd": 699.95,
-    "merchant": "Breville US (list price)",
+    "merchant": "Breville US list price (via Tried and Kept summary — not read directly from Breville)",
     "config": "BES870 brushed stainless",
     "promo": false,
     "source_date": "2026-10-26",
-    "reviewed_date": "2026-12-24",
-    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
+    "reviewed_date": "2027-01-01",
+    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
+    "source_publisher": "Tried and Kept",
+    "source_type": "third-party-summary",
+    "source_url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
    },
    "compatibility": [
     {
@@ -504,7 +534,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "breville-barista-pro",
@@ -555,12 +585,15 @@
    },
    "price": {
     "amount_usd": 849.95,
-    "merchant": "Breville US (list price)",
+    "merchant": "Breville US list price (via Tried and Kept summary — not read directly from Breville)",
     "config": "BES878 brushed stainless",
     "promo": false,
     "source_date": "2026-10-26",
-    "reviewed_date": "2026-12-24",
-    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
+    "reviewed_date": "2027-01-01",
+    "url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/",
+    "source_publisher": "Tried and Kept",
+    "source_type": "third-party-summary",
+    "source_url": "https://triedandkept.com/breville-barista-express-vs-barista-pro/"
    },
    "compatibility": [
     {
@@ -620,7 +653,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "delonghi-dedica-arte",
@@ -675,9 +708,12 @@
     "merchant": "Whole Latte Love (US retailer, direct listing)",
     "config": "EC885M",
     "promo": false,
-    "source_date": "2026-12-28",
-    "reviewed_date": "2026-12-28",
-    "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine",
+    "source_publisher": "wholelattelove.com",
+    "source_type": "retailer",
+    "source_url": "https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine"
    },
    "compatibility": [
     {
@@ -739,7 +775,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "profitec-go",
@@ -790,12 +826,15 @@
    },
    "price": {
     "amount_usd": 1099.0,
-    "merchant": "Clive Coffee (via Samba Coffee price check)",
+    "merchant": "Clive Coffee",
     "config": "Original GO",
     "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "http://samba.coffee/espresso-machines/profitec-go-original"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "http://samba.coffee/espresso-machines/profitec-go-original",
+    "source_publisher": "Samba Coffee",
+    "source_type": "third-party-summary",
+    "source_url": "http://samba.coffee/espresso-machines/profitec-go-original"
    },
    "compatibility": [
     {
@@ -855,7 +894,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "rancilio-silvia",
@@ -910,9 +949,12 @@
     "merchant": "1st-line Equipment",
     "config": "Silvia M V6 stainless",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/",
+    "source_publisher": "1st-line.com",
+    "source_type": "retailer",
+    "source_url": "https://www.1st-line.com/buy/rancilio-silvia-m-espresso-machine/"
    },
    "compatibility": [
     {
@@ -972,7 +1014,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "lelit-marax",
@@ -1026,9 +1068,12 @@
     "merchant": "Seattle Coffee Gear",
     "config": "PL62X stainless",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?mkwid=s-dc_pcrid__pkw__pmt_e_slid__product_ESE558L0040&msclkid=52c5437801411776c92525dbd21a63b1&pgrid=1241349688042207&ptaid=pla-2329384103618826&variant=47157186789683"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?variant=47157186822451",
+    "source_publisher": "seattlecoffeegear.com",
+    "source_type": "retailer",
+    "source_url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?variant=47157186822451"
    },
    "compatibility": [
     {
@@ -1089,7 +1134,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "baratza-encore-esp",
@@ -1121,9 +1166,12 @@
     "merchant": "Seattle Coffee Gear (existing site reference price)",
     "config": "ZCG495 black",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/",
+    "source_publisher": "seattlecoffeegear.com",
+    "source_type": "retailer",
+    "source_url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
    },
    "compatibility": [
     {
@@ -1168,7 +1216,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "fellow-opus",
@@ -1197,12 +1245,15 @@
    },
    "price": {
     "amount_usd": 199.95,
-    "merchant": "Seattle Coffee Gear comparison table / Amazon US",
-    "config": "Opus original",
+    "merchant": "Seattle Coffee Gear",
+    "config": "Opus original; black/white sold out at Seattle Coffee Gear when checked 2027-01-01",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.seattlecoffeegear.com/products/baratza-encore-esp-coffee-and-espresso-grinder/"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.seattlecoffeegear.com/products/fellow-opus-coffee-and-espresso-grinder",
+    "source_publisher": "seattlecoffeegear.com",
+    "source_type": "retailer",
+    "source_url": "https://www.seattlecoffeegear.com/products/fellow-opus-coffee-and-espresso-grinder"
    },
    "compatibility": [
     {
@@ -1255,7 +1306,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "turin-df54",
@@ -1285,11 +1336,14 @@
    "price": {
     "amount_usd": 212.0,
     "merchant": "Cliff & Pebble",
-    "config": "DF54 V4.1 stainless burrs",
+    "config": "DF54 V4.1 stainless burrs; $212 is the pre-order price (est. mid-March 2027), in-stock variants listed $225+ and out of stock when checked",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder?pr_prod_strat=collection_fallback&pr_rec_id=77c5e29eb&pr_rec_pid=10210035433745&pr_ref_pid=9658311868689&pr_request_id=30ab7813-b9de-4849-bc34-27e2505859cd-1796075187&pr_seq=uniform"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder",
+    "source_publisher": "cliffandpebble.com",
+    "source_type": "retailer",
+    "source_url": "https://cliffandpebble.com/products/turin-df54-single-dose-flat-burr-grinder"
    },
    "compatibility": [
     {
@@ -1335,7 +1389,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "eureka-mignon-notte",
@@ -1364,13 +1418,16 @@
     "built_in_grinder": null
    },
    "price": {
-    "amount_usd": 279.0,
+    "amount_usd": 299.0,
     "merchant": "Seattle Coffee Gear",
-    "config": "Mignon Notte black",
-    "promo": true,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black"
+    "config": "Mignon Notte black; pre-order, ships by 2027-01-29 (promo ended)",
+    "promo": false,
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black",
+    "source_publisher": "seattlecoffeegear.com",
+    "source_type": "retailer",
+    "source_url": "https://www.seattlecoffeegear.com/products/eureka-mignon-notte-espresso-grinder-black"
    },
    "compatibility": [
     {
@@ -1416,7 +1473,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "eureka-mignon-specialita",
@@ -1446,12 +1503,15 @@
    },
    "price": {
     "amount_usd": 549.0,
-    "merchant": "Majesty Coffee / Whole Latte Love (color-dependent)",
+    "merchant": "Majesty Coffee",
     "config": "Black/red/white; chrome listed higher",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://cliffandpebble.com/products/eureka-mignon-specialita-coffee-grinder?pr_prod_strat=collection_fallback&pr_rec_id=e44ab217c&pr_rec_pid=1567440961607&pr_ref_pid=10420462682385&pr_request_id=07c558b8-9f7b-470c-bdbe-992d93d874c1-1795630205&pr_seq=uniform"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://majestycoffee.com/products/eureka-mignon-specialita-espresso-grinder",
+    "source_publisher": "majestycoffee.com",
+    "source_type": "retailer",
+    "source_url": "https://majestycoffee.com/products/eureka-mignon-specialita-espresso-grinder"
    },
    "compatibility": [
     {
@@ -1505,7 +1565,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "niche-zero",
@@ -1537,9 +1597,12 @@
     "merchant": "Niche direct (US pricing; shipping and local taxes/duties may apply)",
     "config": "White or black, US plug",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US",
+    "source_publisher": "nichecoffee.co.uk",
+    "source_type": "official",
+    "source_url": "https://www.nichecoffee.co.uk/products/niche-zero?country=US"
    },
    "compatibility": [
     {
@@ -1585,7 +1648,7 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   },
   {
    "id": "breville-smart-grinder-pro",
@@ -1618,9 +1681,12 @@
     "merchant": "Whole Latte Love",
     "config": "BCG820 brushed stainless",
     "promo": false,
-    "source_date": "2026-12-24",
-    "reviewed_date": "2026-12-24",
-    "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822"
+    "source_date": "2027-01-01",
+    "reviewed_date": "2027-01-01",
+    "url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822",
+    "source_publisher": "wholelattelove.com",
+    "source_type": "retailer",
+    "source_url": "https://www.wholelattelove.com/products/breville-bcg820bss-smart-grinder-pro?variant=43358928928822"
    },
    "compatibility": [
     {
@@ -1667,10 +1733,10 @@
     }
    ],
    "url": "https://homeespressoplan.com/planner",
-   "source_date": "2026-12-24"
+   "source_date": "2027-01-01"
   }
  ],
- "data_updated": "2026-12-24",
+ "data_updated": "2027-01-01",
  "site": "HomeEspressoPlan",
  "url": "https://homeespressoplan.com/"
 }

@@ -46,20 +46,20 @@
     "planning_heights_in": {
      "breville-bambino": 13.5,
      "breville-bambino-plus": 14.3,
-     "gaggia-classic-pro-e24": 15.5
+     "gaggia-classic-pro-e24": 14.2
     }
    },
    "result": {
     "breville-bambino": "not a verified fit (conservative planning height 13.5 in; published heights conflict 12.0-13.5 in)",
     "breville-bambino-plus": "does not fit (planning height 14.3 in)",
-    "gaggia-classic-pro-e24": "does not fit (planning height 15.5 in)"
+    "gaggia-classic-pro-e24": "does not fit (North America official height 14.2 in; global official 35.5 cm, about 14.0 in; usable clearance needs headroom above body height)"
    },
-   "note": "Planning dimensions are conservative (largest across sources); tank removal needs extra headroom.",
+   "note": "Bambino/Bambino Plus planning heights stay conservative while sources conflict; Gaggia height is official by region/SKU. Body height is not usable clearance; tank access and cup-plate headroom need extra room.",
    "url": "https://homeespressoplan.com/",
    "source_date": "2026-12-24"
   }
  ],
- "data_updated": "2026-12-24",
+ "data_updated": "2027-01-01",
  "site": "HomeEspressoPlan",
  "url": "https://homeespressoplan.com/"
 }
